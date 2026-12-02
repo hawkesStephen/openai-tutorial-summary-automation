@@ -45,6 +45,32 @@ The processor:
 - Builds readable timestamped paragraphs.
 - Writes cleaned text and structured JSON under `transcripts/cleaned/`.
 
+## Module D: video summarization
+
+The summarizer in `modules/summarizer.py` sends a cleaned transcript to the OpenAI Responses API and produces:
+
+- An executive summary.
+- A detailed timestamped topic summary.
+- Key learning points.
+- Practical applications.
+- Important terminology.
+- Actual prompts and examples versus suggested prompts.
+- A timestamped outline.
+
+Add your API key to the repository `.env` file:
+
+```dotenv
+OPENAI_API_KEY=your-api-key-here
+```
+
+The `.env` file is ignored by Git. Then run the summarizer directly:
+
+```bash
+python -m modules.summarizer transcripts/cleaned/1030188354.json --video-title "Introduction to Prompt Engineering"
+```
+
+Outputs are written to `summaries/videos/` as Markdown and JSON. Completed summaries are cached by transcript, model, and prompt so repeated runs do not call the API again.
+
 ### Authentication and limitations
 
 - This proof currently confirms the English public caption resource; no Vimeo account or API token was required.

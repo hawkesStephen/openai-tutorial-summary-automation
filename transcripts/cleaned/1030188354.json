@@ -1,0 +1,695 @@
+{
+  "source": "transcripts\\original\\1030188354.vtt",
+  "source_format": "vtt",
+  "cleaned_text": "transcripts\\cleaned\\1030188354.txt",
+  "cues": [
+    {
+      "start_seconds": 0.6,
+      "end_seconds": 5.898,
+      "start": "00:00:00.600",
+      "end": "00:00:05.898",
+      "text": "Hi, everyone. My name is Lois and in this short video I'm going to be taking you",
+      "speaker": null
+    },
+    {
+      "start_seconds": 5.898,
+      "end_seconds": 10.795,
+      "start": "00:00:05.898",
+      "end": "00:00:10.795",
+      "text": "through an introduction to prompt engineering. Let's get started with what",
+      "speaker": null
+    },
+    {
+      "start_seconds": 10.795,
+      "end_seconds": 11.6,
+      "start": "00:00:10.795",
+      "end": "00:00:11.600",
+      "text": "is a prompt?",
+      "speaker": null
+    },
+    {
+      "start_seconds": 13.32,
+      "end_seconds": 17.649,
+      "start": "00:00:13.320",
+      "end": "00:00:17.649",
+      "text": "A prompt is simply the question or instruction you give to ChatGPT.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 18.48,
+      "end_seconds": 23.666,
+      "start": "00:00:18.480",
+      "end": "00:00:23.666",
+      "text": "Prompting is the art of communicating with AI models to get a desired output.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 23.666,
+      "end_seconds": 29.057,
+      "start": "00:00:23.666",
+      "end": "00:00:29.057",
+      "text": "The clearer and more detailed your prompt or input, the better the response from",
+      "speaker": null
+    },
+    {
+      "start_seconds": 29.057,
+      "end_seconds": 34.379,
+      "start": "00:00:29.057",
+      "end": "00:00:34.379",
+      "text": "ChatGPT. And please, don't be thrown off by the term engineering. No science or",
+      "speaker": null
+    },
+    {
+      "start_seconds": 34.379,
+      "end_seconds": 39.019,
+      "start": "00:00:34.379",
+      "end": "00:00:39.019",
+      "text": "technical degrees are required to be good at conversing with ChatGPT.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 39.92,
+      "end_seconds": 45.721,
+      "start": "00:00:39.920",
+      "end": "00:00:45.721",
+      "text": "In fact, top tip: when you are learning how to prompt think about it in the same",
+      "speaker": null
+    },
+    {
+      "start_seconds": 45.721,
+      "end_seconds": 51.595,
+      "start": "00:00:45.721",
+      "end": "00:00:51.595",
+      "text": "way you would communicating a task to a human. The more specific and thorough you",
+      "speaker": null
+    },
+    {
+      "start_seconds": 51.595,
+      "end_seconds": 56.955,
+      "start": "00:00:51.595",
+      "end": "00:00:56.955",
+      "text": "are in your communication, the more accurately the task will be completed.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 56.955,
+      "end_seconds": 60.04,
+      "start": "00:00:56.955",
+      "end": "00:01:00.040",
+      "text": "Let's discuss how you craft a great prompt.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 60.82,
+      "end_seconds": 66.56,
+      "start": "00:01:00.820",
+      "end": "00:01:06.560",
+      "text": "A prompt requires three things: context, role, and expectation.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 67.98,
+      "end_seconds": 74.123,
+      "start": "00:01:07.980",
+      "end": "00:01:14.123",
+      "text": "Context is really the material to be worked on; role is about describing who",
+      "speaker": null
+    },
+    {
+      "start_seconds": 74.123,
+      "end_seconds": 80.67699999999999,
+      "start": "00:01:14.123",
+      "end": "00:01:20.677",
+      "text": "you are and what you do, and you can also assign this role or persona to ChatGPT;",
+      "speaker": null
+    },
+    {
+      "start_seconds": 80.67699999999999,
+      "end_seconds": 85.92,
+      "start": "00:01:20.677",
+      "end": "00:01:25.920",
+      "text": "expectation is the desired material you want ChatGPT to generate.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 86.92,
+      "end_seconds": 91.281,
+      "start": "00:01:26.920",
+      "end": "00:01:31.281",
+      "text": "What I'm going to do now is I'm going to show you how you can incorporate this",
+      "speaker": null
+    },
+    {
+      "start_seconds": 91.281,
+      "end_seconds": 94.34,
+      "start": "00:01:31.281",
+      "end": "00:01:34.340",
+      "text": "three-step framework to improve your prompts over time.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 97.34,
+      "end_seconds": 102.646,
+      "start": "00:01:37.340",
+      "end": "00:01:42.646",
+      "text": "In this example, I start by asking a simple question: Can you help me",
+      "speaker": null
+    },
+    {
+      "start_seconds": 102.646,
+      "end_seconds": 108.811,
+      "start": "00:01:42.646",
+      "end": "00:01:48.811",
+      "text": "understand the current trends in global markets? It's very easy to converse with",
+      "speaker": null
+    },
+    {
+      "start_seconds": 108.811,
+      "end_seconds": 114.663,
+      "start": "00:01:48.811",
+      "end": "00:01:54.663",
+      "text": "ChatGPT, and you can get started by asking questions. Just know that ChatGPT",
+      "speaker": null
+    },
+    {
+      "start_seconds": 114.663,
+      "end_seconds": 119.58,
+      "start": "00:01:54.663",
+      "end": "00:01:59.580",
+      "text": "doesn't have enough context to help you do a very detailed task.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 120.58,
+      "end_seconds": 125.615,
+      "start": "00:02:00.580",
+      "end": "00:02:05.615",
+      "text": "So if we wanted to improve this prompt, what we now need to do is add in",
+      "speaker": null
+    },
+    {
+      "start_seconds": 125.615,
+      "end_seconds": 131.005,
+      "start": "00:02:05.615",
+      "end": "00:02:11.005",
+      "text": "additional context to explain who we are, where we work, and what it is we're",
+      "speaker": null
+    },
+    {
+      "start_seconds": 131.005,
+      "end_seconds": 136.608,
+      "start": "00:02:11.005",
+      "end": "00:02:16.608",
+      "text": "trying to do. And when we do that, it is much more likely that we get a response",
+      "speaker": null
+    },
+    {
+      "start_seconds": 136.608,
+      "end_seconds": 138.24,
+      "start": "00:02:16.608",
+      "end": "00:02:18.240",
+      "text": "that supports the task.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 138.94,
+      "end_seconds": 144.113,
+      "start": "00:02:18.940",
+      "end": "00:02:24.113",
+      "text": "So here I am saying, \"I'm a business analyst at Acme Co exploring global",
+      "speaker": null
+    },
+    {
+      "start_seconds": 144.113,
+      "end_seconds": 149.724,
+      "start": "00:02:24.113",
+      "end": "00:02:29.724",
+      "text": "market trends. Can you help me understand the key trends across industries and",
+      "speaker": null
+    },
+    {
+      "start_seconds": 149.724,
+      "end_seconds": 150.38,
+      "start": "00:02:29.724",
+      "end": "00:02:30.380",
+      "text": "regions?\"",
+      "speaker": null
+    },
+    {
+      "start_seconds": 152.52,
+      "end_seconds": 157.84,
+      "start": "00:02:32.520",
+      "end": "00:02:37.840",
+      "text": "Now, the best version of this prompt will also include an expectation.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 159.56,
+      "end_seconds": 164.673,
+      "start": "00:02:39.560",
+      "end": "00:02:44.673",
+      "text": "Here what we're saying is, \"I am a business analyst at ACME CO exploring",
+      "speaker": null
+    },
+    {
+      "start_seconds": 164.673,
+      "end_seconds": 170.002,
+      "start": "00:02:44.673",
+      "end": "00:02:50.002",
+      "text": "global market trends. Can you help me understand the major trends impacting",
+      "speaker": null
+    },
+    {
+      "start_seconds": 170.002,
+      "end_seconds": 175.33100000000002,
+      "start": "00:02:50.002",
+      "end": "00:02:55.331",
+      "text": "global markets, focusing specifically on how technological advancements and",
+      "speaker": null
+    },
+    {
+      "start_seconds": 175.33100000000002,
+      "end_seconds": 179.22,
+      "start": "00:02:55.331",
+      "end": "00:02:59.220",
+      "text": "geopolitical shifts are influencing various industries?",
+      "speaker": null
+    },
+    {
+      "start_seconds": 180.16,
+      "end_seconds": 185.96,
+      "start": "00:03:00.160",
+      "end": "00:03:05.960",
+      "text": "Please highlight the key trends, assess their potential risks, and identify any",
+      "speaker": null
+    },
+    {
+      "start_seconds": 185.96,
+      "end_seconds": 191.314,
+      "start": "00:03:05.960",
+      "end": "00:03:11.314",
+      "text": "challenges organizations might face in adapting their strategies to these",
+      "speaker": null
+    },
+    {
+      "start_seconds": 191.314,
+      "end_seconds": 197.263,
+      "start": "00:03:11.314",
+      "end": "00:03:17.263",
+      "text": "changes.\" Again, what we've done here is we've been explicit about the output and",
+      "speaker": null
+    },
+    {
+      "start_seconds": 197.263,
+      "end_seconds": 198.899,
+      "start": "00:03:17.263",
+      "end": "00:03:18.899",
+      "text": "the focus for ChatGPT.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 199.64,
+      "end_seconds": 205.505,
+      "start": "00:03:19.640",
+      "end": "00:03:25.505",
+      "text": "We want ChatGPT to dial into technology, geopolitical shifts, key trends, and",
+      "speaker": null
+    },
+    {
+      "start_seconds": 205.505,
+      "end_seconds": 211.679,
+      "start": "00:03:25.505",
+      "end": "00:03:31.679",
+      "text": "challenges. What I'm going to do now is I'm going to show another example in this",
+      "speaker": null
+    },
+    {
+      "start_seconds": 211.679,
+      "end_seconds": 212.219,
+      "start": "00:03:31.679",
+      "end": "00:03:32.219",
+      "text": "format.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 214.12,
+      "end_seconds": 216.78,
+      "start": "00:03:34.120",
+      "end": "00:03:36.780",
+      "text": "Again, what we do is we start off with a question.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 217.48,
+      "end_seconds": 222.901,
+      "start": "00:03:37.480",
+      "end": "00:03:42.901",
+      "text": "In this example we're asking ChatGPT, \"Can you help me analyze the attached",
+      "speaker": null
+    },
+    {
+      "start_seconds": 222.901,
+      "end_seconds": 228.836,
+      "start": "00:03:42.901",
+      "end": "00:03:48.836",
+      "text": "product feedback?\" We're then inserting a document that includes that feedback. To",
+      "speaker": null
+    },
+    {
+      "start_seconds": 228.836,
+      "end_seconds": 234.624,
+      "start": "00:03:48.836",
+      "end": "00:03:54.624",
+      "text": "improve this prompt we need to explain who we are, where we work, and what it is",
+      "speaker": null
+    },
+    {
+      "start_seconds": 234.624,
+      "end_seconds": 240.12,
+      "start": "00:03:54.624",
+      "end": "00:04:00.120",
+      "text": "that we're working on, and that's when we need to layer in context and role.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 241.56,
+      "end_seconds": 246.398,
+      "start": "00:04:01.560",
+      "end": "00:04:06.398",
+      "text": "Here we're saying, \"I am a Product Manager at ACME Co. I'm analyzing",
+      "speaker": null
+    },
+    {
+      "start_seconds": 246.398,
+      "end_seconds": 252.247,
+      "start": "00:04:06.398",
+      "end": "00:04:12.247",
+      "text": "feedback on our latest product releases. Can you help me identify common themes in",
+      "speaker": null
+    },
+    {
+      "start_seconds": 252.247,
+      "end_seconds": 254.27,
+      "start": "00:04:12.247",
+      "end": "00:04:14.270",
+      "text": "the attached user feedback?\"",
+      "speaker": null
+    },
+    {
+      "start_seconds": 256.26,
+      "end_seconds": 261.261,
+      "start": "00:04:16.260",
+      "end": "00:04:21.261",
+      "text": "Now what we're going to do is we are going to create the best version of this",
+      "speaker": null
+    },
+    {
+      "start_seconds": 261.261,
+      "end_seconds": 265.736,
+      "start": "00:04:21.261",
+      "end": "00:04:25.736",
+      "text": "prompt. We're going to layer in expectation and be clear with ChatGPT",
+      "speaker": null
+    },
+    {
+      "start_seconds": 265.736,
+      "end_seconds": 268.5,
+      "start": "00:04:25.736",
+      "end": "00:04:28.500",
+      "text": "about the material we want to be generated.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 270.88,
+      "end_seconds": 276.548,
+      "start": "00:04:30.880",
+      "end": "00:04:36.548",
+      "text": "A prompt that is the best version will look like this: \"I am a Product Manager",
+      "speaker": null
+    },
+    {
+      "start_seconds": 276.548,
+      "end_seconds": 281.995,
+      "start": "00:04:36.548",
+      "end": "00:04:41.995",
+      "text": "at ACME CO focused on improving our latest product release. Can you help me",
+      "speaker": null
+    },
+    {
+      "start_seconds": 281.995,
+      "end_seconds": 287.516,
+      "start": "00:04:41.995",
+      "end": "00:04:47.516",
+      "text": "analyze recent user feedback to identify key themes and prioritize areas for",
+      "speaker": null
+    },
+    {
+      "start_seconds": 287.516,
+      "end_seconds": 288.399,
+      "start": "00:04:47.516",
+      "end": "00:04:48.399",
+      "text": "improvement?",
+      "speaker": null
+    },
+    {
+      "start_seconds": 289.3,
+      "end_seconds": 294.763,
+      "start": "00:04:49.300",
+      "end": "00:04:54.763",
+      "text": "Please highlight any reoccurring issues, assess the potential impact on user",
+      "speaker": null
+    },
+    {
+      "start_seconds": 294.763,
+      "end_seconds": 300.008,
+      "start": "00:04:54.763",
+      "end": "00:05:00.008",
+      "text": "satisfaction, and suggest actionable steps we could take to address these",
+      "speaker": null
+    },
+    {
+      "start_seconds": 300.008,
+      "end_seconds": 305.69,
+      "start": "00:05:00.008",
+      "end": "00:05:05.690",
+      "text": "concerns.\" So this final prompt here is being explicit that we want to focus on",
+      "speaker": null
+    },
+    {
+      "start_seconds": 305.69,
+      "end_seconds": 309.26,
+      "start": "00:05:05.690",
+      "end": "00:05:09.260",
+      "text": "specific areas when ChatGPT analyzes the feedback.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 310.2,
+      "end_seconds": 315.825,
+      "start": "00:05:10.200",
+      "end": "00:05:15.825",
+      "text": "And to reiterate, when we spend time thinking about what we are asking for and",
+      "speaker": null
+    },
+    {
+      "start_seconds": 315.825,
+      "end_seconds": 321.523,
+      "start": "00:05:15.825",
+      "end": "00:05:21.523",
+      "text": "how we communicate with ChatGPT, we're going to be much more satisfied with the",
+      "speaker": null
+    },
+    {
+      "start_seconds": 321.523,
+      "end_seconds": 326.637,
+      "start": "00:05:21.523",
+      "end": "00:05:26.637",
+      "text": "responses that we get. So in short, prompt engineering is all about the",
+      "speaker": null
+    },
+    {
+      "start_seconds": 326.637,
+      "end_seconds": 329.56,
+      "start": "00:05:26.637",
+      "end": "00:05:29.560",
+      "text": "better the input to get a better output.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 331.2,
+      "end_seconds": 336.707,
+      "start": "00:05:31.200",
+      "end": "00:05:36.707",
+      "text": "If you're still struggling, here's a top tip from us. You can jump into ChatGPT",
+      "speaker": null
+    },
+    {
+      "start_seconds": 336.707,
+      "end_seconds": 341.861,
+      "start": "00:05:36.707",
+      "end": "00:05:41.861",
+      "text": "and actually ask ChatGPT to give you the top five prompts for you and your",
+      "speaker": null
+    },
+    {
+      "start_seconds": 341.861,
+      "end_seconds": 347.51,
+      "start": "00:05:41.861",
+      "end": "00:05:47.510",
+      "text": "specific role, and this is going to help you to understand how you can also apply",
+      "speaker": null
+    },
+    {
+      "start_seconds": 347.51,
+      "end_seconds": 350.899,
+      "start": "00:05:47.510",
+      "end": "00:05:50.899",
+      "text": "ChatGPT to you and your role and day-to-day tasks",
+      "speaker": null
+    }
+  ],
+  "paragraphs": [
+    {
+      "start_seconds": 0.6,
+      "end_seconds": 17.649,
+      "start": "00:00:00.600",
+      "end": "00:00:17.649",
+      "text": "Hi, everyone. My name is Lois and in this short video I'm going to be taking you through an introduction to prompt engineering. Let's get started with what is a prompt? A prompt is simply the question or instruction you give to ChatGPT.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 18.48,
+      "end_seconds": 39.019,
+      "start": "00:00:18.480",
+      "end": "00:00:39.019",
+      "text": "Prompting is the art of communicating with AI models to get a desired output. The clearer and more detailed your prompt or input, the better the response from ChatGPT. And please, don't be thrown off by the term engineering. No science or technical degrees are required to be good at conversing with ChatGPT.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 39.92,
+      "end_seconds": 60.04,
+      "start": "00:00:39.920",
+      "end": "00:01:00.040",
+      "text": "In fact, top tip: when you are learning how to prompt think about it in the same way you would communicating a task to a human. The more specific and thorough you are in your communication, the more accurately the task will be completed. Let's discuss how you craft a great prompt.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 60.82,
+      "end_seconds": 85.92,
+      "start": "00:01:00.820",
+      "end": "00:01:25.920",
+      "text": "A prompt requires three things: context, role, and expectation. Context is really the material to be worked on; role is about describing who you are and what you do, and you can also assign this role or persona to ChatGPT; expectation is the desired material you want ChatGPT to generate.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 86.92,
+      "end_seconds": 94.34,
+      "start": "00:01:26.920",
+      "end": "00:01:34.340",
+      "text": "What I'm going to do now is I'm going to show you how you can incorporate this three-step framework to improve your prompts over time.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 97.34,
+      "end_seconds": 119.58,
+      "start": "00:01:37.340",
+      "end": "00:01:59.580",
+      "text": "In this example, I start by asking a simple question: Can you help me understand the current trends in global markets? It's very easy to converse with ChatGPT, and you can get started by asking questions. Just know that ChatGPT doesn't have enough context to help you do a very detailed task.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 120.58,
+      "end_seconds": 138.24,
+      "start": "00:02:00.580",
+      "end": "00:02:18.240",
+      "text": "So if we wanted to improve this prompt, what we now need to do is add in additional context to explain who we are, where we work, and what it is we're trying to do. And when we do that, it is much more likely that we get a response that supports the task.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 138.94,
+      "end_seconds": 157.84,
+      "start": "00:02:18.940",
+      "end": "00:02:37.840",
+      "text": "So here I am saying, \"I'm a business analyst at Acme Co exploring global market trends. Can you help me understand the key trends across industries and regions?\" Now, the best version of this prompt will also include an expectation.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 159.56,
+      "end_seconds": 179.22,
+      "start": "00:02:39.560",
+      "end": "00:02:59.220",
+      "text": "Here what we're saying is, \"I am a business analyst at ACME CO exploring global market trends. Can you help me understand the major trends impacting global markets, focusing specifically on how technological advancements and geopolitical shifts are influencing various industries?",
+      "speaker": null
+    },
+    {
+      "start_seconds": 180.16,
+      "end_seconds": 198.899,
+      "start": "00:03:00.160",
+      "end": "00:03:18.899",
+      "text": "Please highlight the key trends, assess their potential risks, and identify any challenges organizations might face in adapting their strategies to these changes.\" Again, what we've done here is we've been explicit about the output and the focus for ChatGPT.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 199.64,
+      "end_seconds": 216.78,
+      "start": "00:03:19.640",
+      "end": "00:03:36.780",
+      "text": "We want ChatGPT to dial into technology, geopolitical shifts, key trends, and challenges. What I'm going to do now is I'm going to show another example in this format. Again, what we do is we start off with a question.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 217.48,
+      "end_seconds": 240.12,
+      "start": "00:03:37.480",
+      "end": "00:04:00.120",
+      "text": "In this example we're asking ChatGPT, \"Can you help me analyze the attached product feedback?\" We're then inserting a document that includes that feedback. To improve this prompt we need to explain who we are, where we work, and what it is that we're working on, and that's when we need to layer in context and role.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 241.56,
+      "end_seconds": 265.736,
+      "start": "00:04:01.560",
+      "end": "00:04:25.736",
+      "text": "Here we're saying, \"I am a Product Manager at ACME Co. I'm analyzing feedback on our latest product releases. Can you help me identify common themes in the attached user feedback?\" Now what we're going to do is we are going to create the best version of this prompt. We're going to layer in expectation and be clear with ChatGPT",
+      "speaker": null
+    },
+    {
+      "start_seconds": 265.736,
+      "end_seconds": 287.516,
+      "start": "00:04:25.736",
+      "end": "00:04:47.516",
+      "text": "about the material we want to be generated. A prompt that is the best version will look like this: \"I am a Product Manager at ACME CO focused on improving our latest product release. Can you help me analyze recent user feedback to identify key themes and prioritize areas for",
+      "speaker": null
+    },
+    {
+      "start_seconds": 287.516,
+      "end_seconds": 309.26,
+      "start": "00:04:47.516",
+      "end": "00:05:09.260",
+      "text": "improvement? Please highlight any reoccurring issues, assess the potential impact on user satisfaction, and suggest actionable steps we could take to address these concerns.\" So this final prompt here is being explicit that we want to focus on specific areas when ChatGPT analyzes the feedback.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 310.2,
+      "end_seconds": 329.56,
+      "start": "00:05:10.200",
+      "end": "00:05:29.560",
+      "text": "And to reiterate, when we spend time thinking about what we are asking for and how we communicate with ChatGPT, we're going to be much more satisfied with the responses that we get. So in short, prompt engineering is all about the better the input to get a better output.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 331.2,
+      "end_seconds": 350.899,
+      "start": "00:05:31.200",
+      "end": "00:05:50.899",
+      "text": "If you're still struggling, here's a top tip from us. You can jump into ChatGPT and actually ask ChatGPT to give you the top five prompts for you and your specific role, and this is going to help you to understand how you can also apply ChatGPT to you and your role and day-to-day tasks",
+      "speaker": null
+    }
+  ],
+  "statistics": {
+    "source_cues": 68,
+    "cleaned_cues": 68,
+    "paragraphs": 17,
+    "duplicate_cues_removed": 0
+  }
+}

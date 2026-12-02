@@ -1,0 +1,33 @@
+[00:00:00.600] Hi, everyone. My name is Lois and in this short video I'm going to be taking you through an introduction to prompt engineering. Let's get started with what is a prompt? A prompt is simply the question or instruction you give to ChatGPT.
+
+[00:00:18.480] Prompting is the art of communicating with AI models to get a desired output. The clearer and more detailed your prompt or input, the better the response from ChatGPT. And please, don't be thrown off by the term engineering. No science or technical degrees are required to be good at conversing with ChatGPT.
+
+[00:00:39.920] In fact, top tip: when you are learning how to prompt think about it in the same way you would communicating a task to a human. The more specific and thorough you are in your communication, the more accurately the task will be completed. Let's discuss how you craft a great prompt.
+
+[00:01:00.820] A prompt requires three things: context, role, and expectation. Context is really the material to be worked on; role is about describing who you are and what you do, and you can also assign this role or persona to ChatGPT; expectation is the desired material you want ChatGPT to generate.
+
+[00:01:26.920] What I'm going to do now is I'm going to show you how you can incorporate this three-step framework to improve your prompts over time.
+
+[00:01:37.340] In this example, I start by asking a simple question: Can you help me understand the current trends in global markets? It's very easy to converse with ChatGPT, and you can get started by asking questions. Just know that ChatGPT doesn't have enough context to help you do a very detailed task.
+
+[00:02:00.580] So if we wanted to improve this prompt, what we now need to do is add in additional context to explain who we are, where we work, and what it is we're trying to do. And when we do that, it is much more likely that we get a response that supports the task.
+
+[00:02:18.940] So here I am saying, "I'm a business analyst at Acme Co exploring global market trends. Can you help me understand the key trends across industries and regions?" Now, the best version of this prompt will also include an expectation.
+
+[00:02:39.560] Here what we're saying is, "I am a business analyst at ACME CO exploring global market trends. Can you help me understand the major trends impacting global markets, focusing specifically on how technological advancements and geopolitical shifts are influencing various industries?
+
+[00:03:00.160] Please highlight the key trends, assess their potential risks, and identify any challenges organizations might face in adapting their strategies to these changes." Again, what we've done here is we've been explicit about the output and the focus for ChatGPT.
+
+[00:03:19.640] We want ChatGPT to dial into technology, geopolitical shifts, key trends, and challenges. What I'm going to do now is I'm going to show another example in this format. Again, what we do is we start off with a question.
+
+[00:03:37.480] In this example we're asking ChatGPT, "Can you help me analyze the attached product feedback?" We're then inserting a document that includes that feedback. To improve this prompt we need to explain who we are, where we work, and what it is that we're working on, and that's when we need to layer in context and role.
+
+[00:04:01.560] Here we're saying, "I am a Product Manager at ACME Co. I'm analyzing feedback on our latest product releases. Can you help me identify common themes in the attached user feedback?" Now what we're going to do is we are going to create the best version of this prompt. We're going to layer in expectation and be clear with ChatGPT
+
+[00:04:25.736] about the material we want to be generated. A prompt that is the best version will look like this: "I am a Product Manager at ACME CO focused on improving our latest product release. Can you help me analyze recent user feedback to identify key themes and prioritize areas for
+
+[00:04:47.516] improvement? Please highlight any reoccurring issues, assess the potential impact on user satisfaction, and suggest actionable steps we could take to address these concerns." So this final prompt here is being explicit that we want to focus on specific areas when ChatGPT analyzes the feedback.
+
+[00:05:10.200] And to reiterate, when we spend time thinking about what we are asking for and how we communicate with ChatGPT, we're going to be much more satisfied with the responses that we get. So in short, prompt engineering is all about the better the input to get a better output.
+
+[00:05:31.200] If you're still struggling, here's a top tip from us. You can jump into ChatGPT and actually ask ChatGPT to give you the top five prompts for you and your specific role, and this is going to help you to understand how you can also apply ChatGPT to you and your role and day-to-day tasks

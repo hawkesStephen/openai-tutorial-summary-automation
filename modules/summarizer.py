@@ -119,25 +119,39 @@ def load_structured_transcript(input_path: Path) -> str:
 
 
 def validate_summary(summary: dict) -> dict:
-    if not isinstance(summary, dict):
-        raise RuntimeError("OpenAI response is not a JSON object")
+    strings = [str]
+    shape = {
+        "executive_summary": str,
+        "detailed_summary": [{"topic": str, "explanation": str, "timestamps": strings}],
+        "key_learning_points": strings,
+        "practical_applications": strings,
+        "important_terminology": [{"term": str, "definition": str, "timestamps": strings}],
+        "prompts_and_examples": {
+            "actual_prompts": [{"prompt": str, "timestamps": strings, "context": str}],
+            "actual_examples": strings,
+            "suggested_prompts": strings,
+        },
+        "timestamped_outline": [{"section": str, "start": str, "summary": str}],
+    }
 
-    missing = [field for field in SUMMARY_FIELDS if field not in summary]
-    if missing:
-        raise RuntimeError("OpenAI summary is missing fields: {0}".format(", ".join(missing)))
+    def check(value, expected, path):
+        if isinstance(expected, dict):
+            if not isinstance(value, dict):
+                raise RuntimeError("{0} must be an object".format(path))
+            for key, child_shape in expected.items():
+                child_path = "{0}.{1}".format(path, key)
+                if key not in value:
+                    raise RuntimeError("OpenAI summary is missing field: {0}".format(child_path))
+                check(value[key], child_shape, child_path)
+        elif isinstance(expected, list):
+            if not isinstance(value, list):
+                raise RuntimeError("{0} must be a list".format(path))
+            for index, item in enumerate(value):
+                check(item, expected[0], "{0}[{1}]".format(path, index))
+        elif not isinstance(value, expected):
+            raise RuntimeError("{0} must be a string".format(path))
 
-    if not isinstance(summary["detailed_summary"], list):
-        raise RuntimeError("detailed_summary must be a list")
-    if not isinstance(summary["key_learning_points"], list):
-        raise RuntimeError("key_learning_points must be a list")
-    if not isinstance(summary["practical_applications"], list):
-        raise RuntimeError("practical_applications must be a list")
-    if not isinstance(summary["important_terminology"], list):
-        raise RuntimeError("important_terminology must be a list")
-    if not isinstance(summary["prompts_and_examples"], dict):
-        raise RuntimeError("prompts_and_examples must be an object")
-    if not isinstance(summary["timestamped_outline"], list):
-        raise RuntimeError("timestamped_outline must be a list")
+    check(summary, shape, "summary")
 
     return summary
 
@@ -259,6 +273,9 @@ def call_openai(
     except urllib.error.URLError as error:
         raise RuntimeError("OpenAI API request failed: {0}".format(error.reason)) from error
 
+    if payload.get("status") in ("incomplete", "failed", "cancelled"):
+        raise RuntimeError("OpenAI response status: {0}".format(payload["status"]))
+
     output_text = payload.get("output_text")
     if not output_text:
         parts = []
@@ -318,10 +335,16 @@ def render_markdown(summary: dict, video_title: Optional[str] = None) -> str:
         lines.extend(["", "No actual prompts were explicitly stated in the transcript."])
 
     lines.extend(["", "### Actual examples"])
-    lines.extend("- " + example for example in examples["actual_examples"]) or lines.extend(["", "None identified."])
+    if examples["actual_examples"]:
+        lines.extend("- " + example for example in examples["actual_examples"])
+    else:
+        lines.extend(["", "None identified."])
 
     lines.extend(["", "### Suggested prompts"])
-    lines.extend("- " + prompt for prompt in examples["suggested_prompts"]) or lines.extend(["", "None suggested."])
+    if examples["suggested_prompts"]:
+        lines.extend("- " + prompt for prompt in examples["suggested_prompts"])
+    else:
+        lines.extend(["", "None suggested."])
 
     lines.extend(["", "## Timestamped outline"])
     for item in summary["timestamped_outline"]:

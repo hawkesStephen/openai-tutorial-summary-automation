@@ -71,6 +71,45 @@ python -m modules.summarizer transcripts/cleaned/1030188354.json --video-title "
 
 Outputs are written to `summaries/videos/` as Markdown and JSON. Completed summaries are cached by transcript, model, and prompt so repeated runs do not call the API again.
 
+## Course discovery
+
+Run the public Academy resource discovery with:
+
+```bash
+python -m modules.course_discovery "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/chatgpt-basics"
+```
+
+Pass a public OpenAI Academy resource URL as the argument. By default the result
+is written to `courses/<resource-slug>.json`; slug collisions use a unique
+suffix. Existing courses are identified by their Academy URL path (ignoring
+trailing slashes, query strings, and fragments), even if their file was renamed.
+If a result already exists, choose whether to rerun and overwrite it; the default
+is to skip without fetching. An unavailable prompt is an error. Use `--output`
+to select a different output path; an existing file there also requires
+confirmation.
+Videos are listed in content order with their title, Vimeo ID, embedded URL, and
+parent resource. Discovery reads the publicly accessible Academy page data; it
+does not authenticate or bypass access restrictions. It supports Plate content
+nodes of type `video`, `media_embed`, and `iframe` with a Vimeo `url` or `src`
+and an explicit `title`. When an embed has no title, discovery requests public
+Vimeo oEmbed metadata. If that metadata is unavailable or lacks a matching title,
+discovery fails without bypassing restrictions; unrecognized Vimeo nodes also
+fail explicitly. The `working-with-files` resource has been checked with a live
+Vimeo embed.
+
+At the last live check the requested URL served the public text resource
+**ChatGPT fundamentals**, with no Vimeo references. The recorded result is
+therefore `no_vimeo_embeds_found`, not a list of videos; it does not establish
+whether a different or older course exists. Discovery is limited to the resource
+content returned by the page and does not follow links to other resources.
+Course-level synthesis is not implemented.
+
+Run the tests with:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
 ### Authentication and limitations
 
 - This proof currently confirms the English public caption resource; no Vimeo account or API token was required.

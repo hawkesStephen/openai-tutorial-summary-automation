@@ -2,9 +2,11 @@ import json
 import os
 import tempfile
 import unittest
+from copy import deepcopy
 from pathlib import Path
+from unittest.mock import patch
 
-from modules.summarizer import load_dotenv, summarize_transcript, validate_summary
+from modules.summarizer import call_openai, load_dotenv, render_markdown, summarize_transcript, validate_summary
 
 
 SAMPLE_SUMMARY = {
@@ -96,6 +98,63 @@ class SummarizerTests(unittest.TestCase):
         incomplete.pop("timestamped_outline")
         with self.assertRaisesRegex(RuntimeError, "timestamped_outline"):
             validate_summary(incomplete)
+
+    def test_validation_rejects_malformed_nested_fields(self):
+        summary = deepcopy(SAMPLE_SUMMARY)
+        del summary["prompts_and_examples"]["actual_prompts"][0]["context"]
+        with self.assertRaisesRegex(RuntimeError, "actual_prompts\\[0\\].context"):
+            validate_summary(summary)
+        summary = deepcopy(SAMPLE_SUMMARY)
+        summary["executive_summary"] = None
+        with self.assertRaisesRegex(RuntimeError, "executive_summary"):
+            validate_summary(summary)
+
+    def test_markdown_empty_messages_only_appear_for_empty_lists(self):
+        summary = deepcopy(SAMPLE_SUMMARY)
+        summary["prompts_and_examples"]["suggested_prompts"] = ["Try this."]
+        markdown = render_markdown(summary)
+        self.assertIn("The global market trends example.", markdown)
+        self.assertNotIn("None identified.", markdown)
+        self.assertIn("Try this.", markdown)
+        self.assertNotIn("None suggested.", markdown)
+
+    def test_incomplete_response_is_not_accepted(self):
+        class Response:
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *args):
+                pass
+
+            def read(self):
+                return json.dumps({
+                    "status": "incomplete",
+                    "output_text": json.dumps(SAMPLE_SUMMARY),
+                }).encode("utf-8")
+
+        with patch("modules.summarizer.urllib.request.urlopen", return_value=Response()):
+            with self.assertRaisesRegex(RuntimeError, "incomplete"):
+                call_openai("prompt", api_key="test-key")
+
+    def test_extracts_responses_api_message_content(self):
+        class Response:
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *args):
+                pass
+
+            def read(self):
+                return json.dumps({
+                    "status": "completed",
+                    "output": [{
+                        "type": "message",
+                        "content": [{"type": "output_text", "text": json.dumps(SAMPLE_SUMMARY)}],
+                    }],
+                }).encode("utf-8")
+
+        with patch("modules.summarizer.urllib.request.urlopen", return_value=Response()):
+            self.assertEqual(SAMPLE_SUMMARY, call_openai("prompt", api_key="test-key"))
 
 
 if __name__ == "__main__":

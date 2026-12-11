@@ -1,0 +1,538 @@
+{
+  "description": "This course on Prompting introduces learners to the art and science of crafting effective prompts to communicate with AI language models like ChatGPT. It begins with foundational concepts defining prompts and prompting, emphasizing clarity, detail, and structure composed of context, role, and expectation. Through examples, the course illustrates improving initial vague questions into detailed, role-specific, and output-focused prompts that yield more relevant AI responses. Building on these basics, the course advances into sophisticated prompt engineering techniques such as output-driven prompt design, persona assignment, use of delimiters, stepwise instructions, few-shot prompting with examples, and structuring prompts for customized GPT deployments including integration with external tools. The iterative nature of refining prompts to enhance AI output quality is underscored throughout, equipping learners with practical methods to tailor AI interactions to their specific professional needs without requiring technical expertise.",
+  "learning_objectives": [
+    {
+      "text": "Understand the definition and components of a prompt and prompting, including context, role, and expectation.",
+      "references": [
+        {
+          "video_id": "1030188354",
+          "timestamps": [
+            "00:00:00.600",
+            "00:01:00.820"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Apply the principle that clear, detailed communication with AI is analogous to instructing a human for effective task completion.",
+      "references": [
+        {
+          "video_id": "1030188354",
+          "timestamps": [
+            "00:00:39.920"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Construct improved prompts by adding relevant user role, context, and explicit expectations to enhance AI response relevance.",
+      "references": [
+        {
+          "video_id": "1030188354",
+          "timestamps": [
+            "00:01:37.340",
+            "00:02:39.560",
+            "00:03:37.480",
+            "00:04:25.736"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Utilize advanced prompt engineering techniques such as output-driven design, persona assignment, delimiters, stepwise instructions, and few-shot prompting.",
+      "references": [
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:01:25.760",
+            "00:02:20.950",
+            "00:03:26.980",
+            "00:04:14.520",
+            "00:04:47.120"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Structure and refine prompts iteratively for enhanced AI model performance and tailor prompts within customized GPT applications, including integration with external tools.",
+      "references": [
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:05:58.180",
+            "00:07:20.496",
+            "00:08:26.736"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Leverage ChatGPT to generate and optimize prompts tailored to specific roles or complex tasks.",
+      "references": [
+        {
+          "video_id": "1030188354",
+          "timestamps": [
+            "00:05:10.200"
+          ]
+        },
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:05:39.700"
+          ]
+        }
+      ]
+    }
+  ],
+  "shared_concepts": [
+    {
+      "text": "A good prompt combines context, role/persona, and clear expectations to guide AI outputs effectively.",
+      "references": [
+        {
+          "video_id": "1030188354",
+          "timestamps": [
+            "00:01:00.820"
+          ]
+        },
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:00:31.200"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Iterative refinement and specificity of prompts improve the quality and relevance of AI responses.",
+      "references": [
+        {
+          "video_id": "1030188354",
+          "timestamps": [
+            "00:05:10.200"
+          ]
+        },
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:08:26.736"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Using persona or assigned roles helps tailor AI responses to user needs and perspectives.",
+      "references": [
+        {
+          "video_id": "1030188354",
+          "timestamps": [
+            "00:01:00.820"
+          ]
+        },
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:02:20.950"
+          ]
+        }
+      ]
+    }
+  ],
+  "combined_learning_points": [
+    {
+      "text": "Prompting is an accessible skill where clarity, detail, and structured components lead to better AI engagement; advanced techniques build on these fundamentals to tailor outputs for complex and specific applications.",
+      "references": [
+        {
+          "video_id": "1030188354",
+          "timestamps": [
+            "00:00:00.600",
+            "00:01:00.820",
+            "00:05:10.200"
+          ]
+        },
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:00:31.200",
+            "00:08:26.736"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Effective prompt engineering involves working backwards from the desired output, using examples and stepwise instructions, and clearly delimiting inputs to guide AI processing and generate nuanced responses.",
+      "references": [
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:01:25.760",
+            "00:03:26.980",
+            "00:04:14.520",
+            "00:04:47.120"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Integration of prompts into GPT environments requires structured formatting and inclusion of external tool actions, advancing AI functionality for specialized workflows.",
+      "references": [
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:05:58.180",
+            "00:07:20.496"
+          ]
+        }
+      ]
+    }
+  ],
+  "practical_applications": [
+    {
+      "text": "Crafting detailed prompts incorporating context, role, and expectations to extract focused insights on diverse topics such as market trends or product feedback analysis.",
+      "references": [
+        {
+          "video_id": "1030188354",
+          "timestamps": [
+            "00:01:37.340",
+            "00:03:37.480"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Assigning personas in prompts to obtain role-specific analyses and marketing insights tailored to professional needs.",
+      "references": [
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:02:20.950"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Employing delimiters and stepwise instructions in prompts to enhance tasks like text translation, editing, and multi-step workflows.",
+      "references": [
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:03:26.980",
+            "00:04:14.520"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Utilizing few-shot prompting with examples to guide AI toward desired response formats and styles.",
+      "references": [
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:04:47.120"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Structuring prompts within GPTs for departmental uses or integration with external APIs and tools by specifying action parameters and instructions.",
+      "references": [
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:06:42.696",
+            "00:07:20.496"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Leveraging ChatGPT itself to create complex, tailored prompts that optimize task efficiency and output quality.",
+      "references": [
+        {
+          "video_id": "1030188354",
+          "timestamps": [
+            "00:05:10.200"
+          ]
+        },
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:05:39.700"
+          ]
+        }
+      ]
+    }
+  ],
+  "important_terminology": [
+    {
+      "term": "Prompt",
+      "definition": "A question or instruction given to ChatGPT to elicit a response.",
+      "references": [
+        {
+          "video_id": "1030188354",
+          "timestamps": [
+            "00:00:00.600"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "Prompting",
+      "definition": "The art of communicating with AI models to get the desired output.",
+      "references": [
+        {
+          "video_id": "1030188354",
+          "timestamps": [
+            "00:00:18.480"
+          ]
+        },
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:00:31.200"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "Context",
+      "definition": "The material or information that the prompt is about or that the AI will work with.",
+      "references": [
+        {
+          "video_id": "1030188354",
+          "timestamps": [
+            "00:01:00.820"
+          ]
+        },
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:00:50.520"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "Role (or Persona)",
+      "definition": "A description of who you are and what you do, which can be assigned to both the user and ChatGPT to guide responses.",
+      "references": [
+        {
+          "video_id": "1030188354",
+          "timestamps": [
+            "00:01:00.820"
+          ]
+        },
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:00:50.520"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "Expectation",
+      "definition": "The specific desired output or result from ChatGPT specified in the prompt.",
+      "references": [
+        {
+          "video_id": "1030188354",
+          "timestamps": [
+            "00:01:00.820"
+          ]
+        },
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:01:15.367"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "Prompt Engineering",
+      "definition": "The process of crafting clear and detailed prompts to improve AI response quality.",
+      "references": [
+        {
+          "video_id": "1030188354",
+          "timestamps": [
+            "00:05:10.200"
+          ]
+        },
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:00:31.200"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "Delimiters",
+      "definition": "Symbols (like triple quotes) used to visibly mark the beginning and end of input sections in prompts.",
+      "references": [
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:03:26.980"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "Step-by-Step Instructions",
+      "definition": "Explicit sequential commands given in a prompt to guide a complex process in discrete stages.",
+      "references": [
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:04:14.520"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "Few-Shot Prompting",
+      "definition": "A prompting technique that includes one or more examples in the prompt to demonstrate the desired response style or format.",
+      "references": [
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:04:47.120"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "GPTs",
+      "definition": "Customized versions or applications of the GPT model supporting specific tasks or integrated with external tools.",
+      "references": [
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:05:58.180"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "Custom Actions",
+      "definition": "External functions or API calls integrated into GPTs that the model can invoke using defined action names and parameters.",
+      "references": [
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:07:20.496"
+          ]
+        }
+      ]
+    }
+  ],
+  "recommended_next_steps": [
+    {
+      "text": "Practice creating prompts by clearly defining context, user role, and expected outputs in various scenarios to deepen understanding of foundational principles.",
+      "references": [
+        {
+          "video_id": "1030188354",
+          "timestamps": [
+            "00:01:37.340",
+            "00:03:37.480"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Experiment with advanced prompting techniques such as using delimiters, stepwise instructions, and few-shot prompting to handle complex tasks or multi-step instructions.",
+      "references": [
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:03:26.980",
+            "00:04:47.120"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Explore building customized GPT prompts with structured formatting and integration of external actions to extend AI capability for specific professional workflows.",
+      "references": [
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:05:58.180",
+            "00:07:20.496"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Use ChatGPT as a creative assistant to generate and refine prompts tailored to particular roles or challenging tasks, iterating to optimize output quality.",
+      "references": [
+        {
+          "video_id": "1030188354",
+          "timestamps": [
+            "00:05:10.200"
+          ]
+        },
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:05:39.700"
+          ]
+        }
+      ]
+    }
+  ],
+  "connections_and_overlaps": [
+    {
+      "text": "Both introductory and advanced videos emphasize that a high-quality prompt includes context, role/persona, and expectation, forming the core framework for guiding AI responses.",
+      "references": [
+        {
+          "video_id": "1030188354",
+          "timestamps": [
+            "00:01:00.820"
+          ]
+        },
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:00:31.200"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Iterative refinement of prompts based on output quality is recognized as essential across the course, illustrating the need to evolve prompt design through practice and feedback.",
+      "references": [
+        {
+          "video_id": "1030188354",
+          "timestamps": [
+            "00:05:10.200"
+          ]
+        },
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:08:26.736"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The utility of ChatGPT itself in assisting prompt creation appears in both videos as a practical tip for enhancing prompt crafting skills.",
+      "references": [
+        {
+          "video_id": "1030188354",
+          "timestamps": [
+            "00:05:10.200"
+          ]
+        },
+        {
+          "video_id": "1030191433",
+          "timestamps": [
+            "00:05:39.700"
+          ]
+        }
+      ]
+    }
+  ],
+  "final_course_summary": "This comprehensive Prompting course equips learners with foundational and advanced skills to communicate effectively with AI language models like ChatGPT. Starting from defining basic components—context, role, expectation—it guides users through crafting clear, detailed prompts that improve AI response relevance and usefulness. Advancing further, the course introduces nuanced prompt engineering strategies including output-driven design, persona assignment, use of delimiters, sequential instructions, few-shot examples, and prompt structuring for customized GPT applications with integrated tools. Emphasizing accessibility for non-technical users, iterative refinement, and leveraging AI to generate prompts, the course prepares professionals to harness AI capabilities efficiently for diverse, complex tasks in real-world settings."
+}

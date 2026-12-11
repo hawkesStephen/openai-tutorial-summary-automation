@@ -1,0 +1,27 @@
+{
+  "course": {
+    "title": "Prompting ",
+    "url": "https://academy.openai.com/home/clubs/work-users-ynjqu/resources/prompting"
+  },
+  "status": "videos_found",
+  "videos": [
+    {
+      "title": "Introduction to Prompt Engineering",
+      "id": "1030188354",
+      "url": "https://vimeo.com/1030188354",
+      "parent_course": {
+        "title": "Prompting ",
+        "url": "https://academy.openai.com/home/clubs/work-users-ynjqu/resources/prompting"
+      }
+    },
+    {
+      "title": "Advanced Prompt Engineering",
+      "id": "1030191433",
+      "url": "https://vimeo.com/1030191433",
+      "parent_course": {
+        "title": "Prompting ",
+        "url": "https://academy.openai.com/home/clubs/work-users-ynjqu/resources/prompting"
+      }
+    }
+  ]
+}

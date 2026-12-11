@@ -161,6 +161,9 @@ def call_openai(
     model: str = DEFAULT_MODEL,
     api_key: Optional[str] = None,
     timeout: int = 120,
+    schema: Optional[dict] = None,
+    schema_name: str = "video_summary",
+    validator: Callable[[dict], dict] = validate_summary,
 ) -> dict:
     load_dotenv()
     api_key = api_key or os.getenv("OPENAI_API_KEY")
@@ -253,6 +256,9 @@ def call_openai(
         },
         "store": False,
     }
+    if schema is not None:
+        body["text"]["format"]["schema"] = schema
+        body["text"]["format"]["name"] = schema_name
 
     request = urllib.request.Request(
         base_url + "/responses",
@@ -291,7 +297,7 @@ def call_openai(
         raise RuntimeError("OpenAI response contained no text output")
 
     try:
-        return validate_summary(json.loads(output_text))
+        return validator(json.loads(output_text))
     except json.JSONDecodeError as error:
         raise RuntimeError("OpenAI response was not valid JSON: {0}".format(error)) from error
 

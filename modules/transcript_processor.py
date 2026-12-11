@@ -1,4 +1,5 @@
 import argparse
+import hashlib
 import html
 import json
 import re
@@ -18,6 +19,7 @@ SPEAKER_RE = re.compile(
     re.DOTALL,
 )
 HTML_TAG_RE = re.compile(r"<[^>]+>")
+PROCESSOR_VERSION = 1
 
 
 @dataclass(frozen=True)
@@ -290,6 +292,8 @@ def process_transcript(
 
     result = {
         "source": str(input_path),
+        "source_sha256": hashlib.sha256(input_path.read_bytes()).hexdigest(),
+        "processor_version": PROCESSOR_VERSION,
         "source_format": input_path.suffix.lower().lstrip(".") or "text",
         "cleaned_text": str(cleaned_path),
         "cues": [cue_to_json(cue) for cue in cleaned_cues],

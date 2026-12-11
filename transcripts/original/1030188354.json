@@ -138,6 +138,7 @@
   ],
   "retrieval_method": "public Vimeo caption resource",
   "bytes": 6879,
+  "sha256": "9c9c4ae409dd945da4afe545aa98c77c4ef0ef22355c84f18e2fb75a133e5693",
   "content_type": "text/vtt; charset=utf-8",
   "output": "transcripts\\original\\1030188354.vtt"
 }

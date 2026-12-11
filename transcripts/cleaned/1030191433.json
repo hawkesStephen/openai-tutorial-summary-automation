@@ -1,0 +1,1113 @@
+{
+  "source": "transcripts\\original\\1030191433.vtt",
+  "source_sha256": "2f799a3291e6db0858d00740b76d33fd8a448b4a9ea00558568568b7964e84a2",
+  "processor_version": 1,
+  "source_format": "vtt",
+  "cleaned_text": "transcripts\\cleaned\\1030191433.txt",
+  "cues": [
+    {
+      "start_seconds": 1.04,
+      "end_seconds": 4.899,
+      "start": "00:00:01.040",
+      "end": "00:00:04.899",
+      "text": "Hi, everyone. My name is Diane, and today I'm going to be taking you through",
+      "speaker": null
+    },
+    {
+      "start_seconds": 4.899,
+      "end_seconds": 6.34,
+      "start": "00:00:04.899",
+      "end": "00:00:06.340",
+      "text": "advanced prompt engineering.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 7.24,
+      "end_seconds": 11.837,
+      "start": "00:00:07.240",
+      "end": "00:00:11.837",
+      "text": "Hopefully you watched our Introduction to Prompt Engineering video or attended one",
+      "speaker": null
+    },
+    {
+      "start_seconds": 11.837,
+      "end_seconds": 15.981,
+      "start": "00:00:11.837",
+      "end": "00:00:15.981",
+      "text": "of our ChatGPT Enterprise webinars. Ideally, you are already familiar with",
+      "speaker": null
+    },
+    {
+      "start_seconds": 15.981,
+      "end_seconds": 20.238,
+      "start": "00:00:15.981",
+      "end": "00:00:20.238",
+      "text": "the basic concepts of prompt engineering. In this video, I will outline more",
+      "speaker": null
+    },
+    {
+      "start_seconds": 20.238,
+      "end_seconds": 24.722,
+      "start": "00:00:20.238",
+      "end": "00:00:24.722",
+      "text": "advanced techniques and demonstrate how they can be used to achieve more precise",
+      "speaker": null
+    },
+    {
+      "start_seconds": 24.722,
+      "end_seconds": 27.049,
+      "start": "00:00:24.722",
+      "end": "00:00:27.049",
+      "text": "and nuanced responses. So let's get going.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 31.2,
+      "end_seconds": 35.829,
+      "start": "00:00:31.200",
+      "end": "00:00:35.829",
+      "text": "To review, prompt engineering is the process of designing and refining the",
+      "speaker": null
+    },
+    {
+      "start_seconds": 35.829,
+      "end_seconds": 40.522,
+      "start": "00:00:35.829",
+      "end": "00:00:40.522",
+      "text": "language we use to get the best output from a large language model. Prompts",
+      "speaker": null
+    },
+    {
+      "start_seconds": 40.522,
+      "end_seconds": 45.088,
+      "start": "00:00:40.522",
+      "end": "00:00:45.088",
+      "text": "provide ChatGPT with the relevant context, information, instructions, and",
+      "speaker": null
+    },
+    {
+      "start_seconds": 45.088,
+      "end_seconds": 48.64,
+      "start": "00:00:45.088",
+      "end": "00:00:48.640",
+      "text": "examples to help it formulate the most relevant response.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 50.52,
+      "end_seconds": 56.144,
+      "start": "00:00:50.520",
+      "end": "00:00:56.144",
+      "text": "In our introduction to prompt engineering video, we talked about the three things a",
+      "speaker": null
+    },
+    {
+      "start_seconds": 56.144,
+      "end_seconds": 59.78,
+      "start": "00:00:56.144",
+      "end": "00:00:59.780",
+      "text": "good prompt requires: context, role, and expectations.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 60.66,
+      "end_seconds": 65.369,
+      "start": "00:01:00.660",
+      "end": "00:01:05.369",
+      "text": "Context grounds the model in the information required to complete the task",
+      "speaker": null
+    },
+    {
+      "start_seconds": 65.369,
+      "end_seconds": 70.336,
+      "start": "00:01:05.369",
+      "end": "00:01:10.336",
+      "text": "or answer the question at hand. Role allows it to adopt a persona based on its",
+      "speaker": null
+    },
+    {
+      "start_seconds": 70.336,
+      "end_seconds": 75.367,
+      "start": "00:01:10.336",
+      "end": "00:01:15.367",
+      "text": "understanding of what a marketer does, or an engineer. An expectation helps the",
+      "speaker": null
+    },
+    {
+      "start_seconds": 75.367,
+      "end_seconds": 80.27,
+      "start": "00:01:15.367",
+      "end": "00:01:20.270",
+      "text": "model understand how to structure its output. Are you looking for a sentence,",
+      "speaker": null
+    },
+    {
+      "start_seconds": 80.27,
+      "end_seconds": 82.979,
+      "start": "00:01:20.270",
+      "end": "00:01:22.979",
+      "text": "paragraphs, bullet points, JSON, et cetera?",
+      "speaker": null
+    },
+    {
+      "start_seconds": 85.76,
+      "end_seconds": 90.80799999999999,
+      "start": "00:01:25.760",
+      "end": "00:01:30.808",
+      "text": "I want to quickly talk about why prompting matters and how the words we",
+      "speaker": null
+    },
+    {
+      "start_seconds": 90.80799999999999,
+      "end_seconds": 96.28999999999999,
+      "start": "00:01:30.808",
+      "end": "00:01:36.290",
+      "text": "choose steer the output that the model produces. You see here four relatively",
+      "speaker": null
+    },
+    {
+      "start_seconds": 96.28999999999999,
+      "end_seconds": 101.916,
+      "start": "00:01:36.290",
+      "end": "00:01:41.916",
+      "text": "similar prompts which all have roughly the same context, but the desired output",
+      "speaker": null
+    },
+    {
+      "start_seconds": 101.916,
+      "end_seconds": 104.08,
+      "start": "00:01:41.916",
+      "end": "00:01:44.080",
+      "text": "for each of them is different.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 104.14,
+      "end_seconds": 109.19,
+      "start": "00:01:44.140",
+      "end": "00:01:49.190",
+      "text": "So I hope this helps you see how working backwards from the output you're looking",
+      "speaker": null
+    },
+    {
+      "start_seconds": 109.19,
+      "end_seconds": 114.05199999999999,
+      "start": "00:01:49.190",
+      "end": "00:01:54.052",
+      "text": "for to help inform how you prompt is really important. If you're looking for a",
+      "speaker": null
+    },
+    {
+      "start_seconds": 114.05199999999999,
+      "end_seconds": 119.039,
+      "start": "00:01:54.052",
+      "end": "00:01:59.039",
+      "text": "full detailed biography of a president, you'll need to write your prompt in such",
+      "speaker": null
+    },
+    {
+      "start_seconds": 119.039,
+      "end_seconds": 121.06,
+      "start": "00:01:59.039",
+      "end": "00:02:01.060",
+      "text": "a way that you're very specific.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 121.72,
+      "end_seconds": 126.269,
+      "start": "00:02:01.720",
+      "end": "00:02:06.269",
+      "text": "You can see this last prompt here, \"Write a section of a biography of the sixth",
+      "speaker": null
+    },
+    {
+      "start_seconds": 126.269,
+      "end_seconds": 130.993,
+      "start": "00:02:06.269",
+      "end": "00:02:10.993",
+      "text": "President of the United States, focusing only on his first year in office.\" If you",
+      "speaker": null
+    },
+    {
+      "start_seconds": 130.993,
+      "end_seconds": 135.717,
+      "start": "00:02:10.993",
+      "end": "00:02:15.717",
+      "text": "wanted that output, but you started with, \"Write a biography for each president of",
+      "speaker": null
+    },
+    {
+      "start_seconds": 135.717,
+      "end_seconds": 139.916,
+      "start": "00:02:15.717",
+      "end": "00:02:19.916",
+      "text": "the United States,\" it's going to provide you with forty-six one-sentence",
+      "speaker": null
+    },
+    {
+      "start_seconds": 139.916,
+      "end_seconds": 140.5,
+      "start": "00:02:19.916",
+      "end": "00:02:20.500",
+      "text": "summaries.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 140.95,
+      "end_seconds": 144.983,
+      "start": "00:02:20.950",
+      "end": "00:02:24.983",
+      "text": "So you really need to think about what you're looking to achieve and whether any",
+      "speaker": null
+    },
+    {
+      "start_seconds": 144.983,
+      "end_seconds": 148.761,
+      "start": "00:02:24.983",
+      "end": "00:02:28.761",
+      "text": "single prompt can get you there, or if you need to break your prompt into a",
+      "speaker": null
+    },
+    {
+      "start_seconds": 148.761,
+      "end_seconds": 149.68,
+      "start": "00:02:28.761",
+      "end": "00:02:29.680",
+      "text": "series of prompts.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 151.66,
+      "end_seconds": 156.393,
+      "start": "00:02:31.660",
+      "end": "00:02:36.393",
+      "text": "Let's dig into the prompt engineering techniques. I'm going to start with",
+      "speaker": null
+    },
+    {
+      "start_seconds": 156.393,
+      "end_seconds": 161.389,
+      "start": "00:02:36.393",
+      "end": "00:02:41.389",
+      "text": "refreshing on why persona is important. Without adopting a persona, if we ask",
+      "speaker": null
+    },
+    {
+      "start_seconds": 161.389,
+      "end_seconds": 166.451,
+      "start": "00:02:41.389",
+      "end": "00:02:46.451",
+      "text": "ChatGPT to summarize perfume trends in India for the past three years, it will",
+      "speaker": null
+    },
+    {
+      "start_seconds": 166.451,
+      "end_seconds": 171.251,
+      "start": "00:02:46.451",
+      "end": "00:02:51.251",
+      "text": "give us a pretty generic high-level summary of shifting consumer fragrance",
+      "speaker": null
+    },
+    {
+      "start_seconds": 171.251,
+      "end_seconds": 172.04,
+      "start": "00:02:51.251",
+      "end": "00:02:52.040",
+      "text": "preferences.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 173.02,
+      "end_seconds": 177.688,
+      "start": "00:02:53.020",
+      "end": "00:02:57.688",
+      "text": "However, if we tell it that you are a marketing manager at a beauty company",
+      "speaker": null
+    },
+    {
+      "start_seconds": 177.688,
+      "end_seconds": 182.735,
+      "start": "00:02:57.688",
+      "end": "00:03:02.735",
+      "text": "exploring new territories, um, and asking it to summarize perfume trends in India",
+      "speaker": null
+    },
+    {
+      "start_seconds": 182.735,
+      "end_seconds": 187.593,
+      "start": "00:03:02.735",
+      "end": "00:03:07.593",
+      "text": "for the past three years, it will provide a very targeted fragrance preference",
+      "speaker": null
+    },
+    {
+      "start_seconds": 187.593,
+      "end_seconds": 192.135,
+      "start": "00:03:07.593",
+      "end": "00:03:12.135",
+      "text": "trend summary with details about sustainability and ingredients insights,",
+      "speaker": null
+    },
+    {
+      "start_seconds": 192.135,
+      "end_seconds": 195.29,
+      "start": "00:03:12.135",
+      "end": "00:03:15.290",
+      "text": "online versus digital trends, key industry players.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 196.44,
+      "end_seconds": 201.75,
+      "start": "00:03:16.440",
+      "end": "00:03:21.750",
+      "text": "In summary, it will target the output towards a marketing manager, which is the",
+      "speaker": null
+    },
+    {
+      "start_seconds": 201.75,
+      "end_seconds": 203.52,
+      "start": "00:03:21.750",
+      "end": "00:03:23.520",
+      "text": "persona we assigned it to.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 206.98,
+      "end_seconds": 213.696,
+      "start": "00:03:26.980",
+      "end": "00:03:33.696",
+      "text": "To talk about our first advance concept, delimiters. This is the idea of",
+      "speaker": null
+    },
+    {
+      "start_seconds": 213.696,
+      "end_seconds": 220.98,
+      "start": "00:03:33.696",
+      "end": "00:03:40.980",
+      "text": "creating-- using, um, using something to create a logical break in the prompt.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 221.66,
+      "end_seconds": 226.883,
+      "start": "00:03:41.660",
+      "end": "00:03:46.883",
+      "text": "So here we've used quotations to really highlight the input text that we are",
+      "speaker": null
+    },
+    {
+      "start_seconds": 226.883,
+      "end_seconds": 231.897,
+      "start": "00:03:46.883",
+      "end": "00:03:51.897",
+      "text": "asking to be translated. You can see the prompt says, \"Translate the text",
+      "speaker": null
+    },
+    {
+      "start_seconds": 231.897,
+      "end_seconds": 237.05,
+      "start": "00:03:51.897",
+      "end": "00:03:57.050",
+      "text": "delimited by triple quotes to French.\" Here is that text with the quotation",
+      "speaker": null
+    },
+    {
+      "start_seconds": 237.05,
+      "end_seconds": 241.019,
+      "start": "00:03:57.050",
+      "end": "00:04:01.019",
+      "text": "delimiters, and the output provides us with a translation.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 243.1,
+      "end_seconds": 248.212,
+      "start": "00:04:03.100",
+      "end": "00:04:08.212",
+      "text": "The second key advanced topic I wanna talk about is step-by-step instructions,",
+      "speaker": null
+    },
+    {
+      "start_seconds": 248.212,
+      "end_seconds": 252.859,
+      "start": "00:04:08.212",
+      "end": "00:04:12.859",
+      "text": "so really breaking down the processing of a prompt into concrete steps.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 254.52,
+      "end_seconds": 259.496,
+      "start": "00:04:14.520",
+      "end": "00:04:19.496",
+      "text": "Here we are telling the model that it will be given texts delimited by triple",
+      "speaker": null
+    },
+    {
+      "start_seconds": 259.496,
+      "end_seconds": 264.276,
+      "start": "00:04:19.496",
+      "end": "00:04:24.276",
+      "text": "quotes, and we want it to start by reading the text, then provide feedback",
+      "speaker": null
+    },
+    {
+      "start_seconds": 264.276,
+      "end_seconds": 268.925,
+      "start": "00:04:24.276",
+      "end": "00:04:28.925",
+      "text": "on grammar and structure, move on to rewriting the text with recommended",
+      "speaker": null
+    },
+    {
+      "start_seconds": 268.925,
+      "end_seconds": 272.92,
+      "start": "00:04:28.925",
+      "end": "00:04:32.920",
+      "text": "edits, and finally translate the text into French and Spanish.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 274.02,
+      "end_seconds": 279.77,
+      "start": "00:04:34.020",
+      "end": "00:04:39.770",
+      "text": "We have broken down what could have been a paragraph explanation of our prompt",
+      "speaker": null
+    },
+    {
+      "start_seconds": 279.77,
+      "end_seconds": 284.399,
+      "start": "00:04:39.770",
+      "end": "00:04:44.399",
+      "text": "into very distinct steps that will help the model achieve that.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 287.12,
+      "end_seconds": 293.203,
+      "start": "00:04:47.120",
+      "end": "00:04:53.203",
+      "text": "Moving on to few shot prompting. Few shot prompting actually provides an example",
+      "speaker": null
+    },
+    {
+      "start_seconds": 293.203,
+      "end_seconds": 296.36,
+      "start": "00:04:53.203",
+      "end": "00:04:56.360",
+      "text": "within your prompt for ChatGPT to emulate.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 297.2,
+      "end_seconds": 302.072,
+      "start": "00:04:57.200",
+      "end": "00:05:02.072",
+      "text": "So in this prompt, we've used a couple of the advanced techniques. We are telling",
+      "speaker": null
+    },
+    {
+      "start_seconds": 302.072,
+      "end_seconds": 306.883,
+      "start": "00:05:02.072",
+      "end": "00:05:06.883",
+      "text": "it, it will be provided with a text, that its task involves two steps that we've",
+      "speaker": null
+    },
+    {
+      "start_seconds": 306.883,
+      "end_seconds": 310.72,
+      "start": "00:05:06.883",
+      "end": "00:05:10.720",
+      "text": "broken down into step-by-step instructions. The first will be to",
+      "speaker": null
+    },
+    {
+      "start_seconds": 310.72,
+      "end_seconds": 313.399,
+      "start": "00:05:10.720",
+      "end": "00:05:13.399",
+      "text": "summarize the text into one concise sentence.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 313.98,
+      "end_seconds": 319.057,
+      "start": "00:05:13.980",
+      "end": "00:05:19.057",
+      "text": "The second will be to translate that summary into French. We've given it more",
+      "speaker": null
+    },
+    {
+      "start_seconds": 319.057,
+      "end_seconds": 324.135,
+      "start": "00:05:19.057",
+      "end": "00:05:24.135",
+      "text": "guidance in terms of creativity. We want it to not be very creative. And then",
+      "speaker": null
+    },
+    {
+      "start_seconds": 324.135,
+      "end_seconds": 327.61,
+      "start": "00:05:24.135",
+      "end": "00:05:27.610",
+      "text": "we've used delimiters to provide the text to process.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 327.8,
+      "end_seconds": 332.048,
+      "start": "00:05:27.800",
+      "end": "00:05:32.048",
+      "text": "And last here, we've done what we call few shop prompting, which is actually",
+      "speaker": null
+    },
+    {
+      "start_seconds": 332.048,
+      "end_seconds": 335.956,
+      "start": "00:05:32.048",
+      "end": "00:05:35.956",
+      "text": "giving it an example of something that has already been summarized and",
+      "speaker": null
+    },
+    {
+      "start_seconds": 335.956,
+      "end_seconds": 336.58,
+      "start": "00:05:35.956",
+      "end": "00:05:36.580",
+      "text": "translated.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 339.7,
+      "end_seconds": 344.168,
+      "start": "00:05:39.700",
+      "end": "00:05:44.168",
+      "text": "Lastly, ChatGPT is a great prompt engineer, so you can use it to help you",
+      "speaker": null
+    },
+    {
+      "start_seconds": 344.168,
+      "end_seconds": 348.884,
+      "start": "00:05:44.168",
+      "end": "00:05:48.884",
+      "text": "write your prompts. Here we've, uh, asked it to write a prompt that processes",
+      "speaker": null
+    },
+    {
+      "start_seconds": 348.884,
+      "end_seconds": 353.787,
+      "start": "00:05:48.884",
+      "end": "00:05:53.787",
+      "text": "company ten K documentation, and you can see that the output has given us a very",
+      "speaker": null
+    },
+    {
+      "start_seconds": 353.787,
+      "end_seconds": 354.779,
+      "start": "00:05:53.787",
+      "end": "00:05:54.779",
+      "text": "detailed prompt.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 358.18,
+      "end_seconds": 363.74,
+      "start": "00:05:58.180",
+      "end": "00:06:03.740",
+      "text": "I'd like to move on to how to prompt within GPTs. Obviously, it's very",
+      "speaker": null
+    },
+    {
+      "start_seconds": 363.74,
+      "end_seconds": 370.026,
+      "start": "00:06:03.740",
+      "end": "00:06:10.026",
+      "text": "important within GPTs for the model to follow the instructions And so here, you",
+      "speaker": null
+    },
+    {
+      "start_seconds": 370.026,
+      "end_seconds": 375.99,
+      "start": "00:06:10.026",
+      "end": "00:06:15.990",
+      "text": "can see that, uh, the prompt within GPTs is really broken up into different",
+      "speaker": null
+    },
+    {
+      "start_seconds": 375.99,
+      "end_seconds": 376.715,
+      "start": "00:06:15.990",
+      "end": "00:06:16.715",
+      "text": "sections.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 377.536,
+      "end_seconds": 382.856,
+      "start": "00:06:17.536",
+      "end": "00:06:22.856",
+      "text": "Our key takeaways are to use section headers like context, instructions,",
+      "speaker": null
+    },
+    {
+      "start_seconds": 382.856,
+      "end_seconds": 383.456,
+      "start": "00:06:22.856",
+      "end": "00:06:23.456",
+      "text": "example.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 385.036,
+      "end_seconds": 390.889,
+      "start": "00:06:25.036",
+      "end": "00:06:30.889",
+      "text": "Use spacing as well as delimiters to visually separate key parts of the input,",
+      "speaker": null
+    },
+    {
+      "start_seconds": 390.889,
+      "end_seconds": 396.895,
+      "start": "00:06:30.889",
+      "end": "00:06:36.895",
+      "text": "and use formatting like markdown to help emphasize certain, uh, key headers, key",
+      "speaker": null
+    },
+    {
+      "start_seconds": 396.895,
+      "end_seconds": 400.696,
+      "start": "00:06:36.895",
+      "end": "00:06:40.696",
+      "text": "pieces of information that the model should follow.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 402.696,
+      "end_seconds": 406.31600000000003,
+      "start": "00:06:42.696",
+      "end": "00:06:46.316",
+      "text": "Here's a good e-example of prompt engineering within a GPT.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 407.916,
+      "end_seconds": 411.456,
+      "start": "00:06:47.916",
+      "end": "00:06:51.456",
+      "text": "You might be creating a GPT for the HR team to answer questions.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 413.276,
+      "end_seconds": 418.62,
+      "start": "00:06:53.276",
+      "end": "00:06:58.620",
+      "text": "Instead of putting this block of text, ideally, you're breaking into context",
+      "speaker": null
+    },
+    {
+      "start_seconds": 418.62,
+      "end_seconds": 424.108,
+      "start": "00:06:58.620",
+      "end": "00:07:04.108",
+      "text": "with markdown saying, \"You are a member of the HR team,\" and instructions that",
+      "speaker": null
+    },
+    {
+      "start_seconds": 424.108,
+      "end_seconds": 429.809,
+      "start": "00:07:04.108",
+      "end": "00:07:09.809",
+      "text": "inform the GPT that the user's question should be found in the knowledge document",
+      "speaker": null
+    },
+    {
+      "start_seconds": 429.809,
+      "end_seconds": 435.296,
+      "start": "00:07:09.809",
+      "end": "00:07:15.296",
+      "text": "or should be found by browsing the web, and if it cannot be answered, the user",
+      "speaker": null
+    },
+    {
+      "start_seconds": 435.296,
+      "end_seconds": 436.936,
+      "start": "00:07:15.296",
+      "end": "00:07:16.936",
+      "text": "should reach out to HR.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 440.496,
+      "end_seconds": 442.695,
+      "start": "00:07:20.496",
+      "end": "00:07:22.695",
+      "text": "You can see here some of those call outs.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 444.956,
+      "end_seconds": 449.793,
+      "start": "00:07:24.956",
+      "end": "00:07:29.793",
+      "text": "Next, when it comes to GPTs that are connected to external tools via custom",
+      "speaker": null
+    },
+    {
+      "start_seconds": 449.793,
+      "end_seconds": 454.761,
+      "start": "00:07:29.793",
+      "end": "00:07:34.761",
+      "text": "actions, it's important to pay close attention to action names and parameters",
+      "speaker": null
+    },
+    {
+      "start_seconds": 454.761,
+      "end_seconds": 459.467,
+      "start": "00:07:34.761",
+      "end": "00:07:39.467",
+      "text": "and to understand their inputs and outputs. So here in a GPT where we are",
+      "speaker": null
+    },
+    {
+      "start_seconds": 459.467,
+      "end_seconds": 464.436,
+      "start": "00:07:39.467",
+      "end": "00:07:44.436",
+      "text": "getting information on latitude and longitude and getting a weather forecast,",
+      "speaker": null
+    },
+    {
+      "start_seconds": 465.996,
+      "end_seconds": 468.56600000000003,
+      "start": "00:07:45.996",
+      "end": "00:07:48.566",
+      "text": "we wanna pay attention to the action name and the action parameter.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 472.236,
+      "end_seconds": 476.512,
+      "start": "00:07:52.236",
+      "end": "00:07:56.512",
+      "text": "In so doing, we can add that information into the instructions. So we provide our",
+      "speaker": null
+    },
+    {
+      "start_seconds": 476.512,
+      "end_seconds": 480.522,
+      "start": "00:07:56.512",
+      "end": "00:08:00.522",
+      "text": "context. A user will ask questions about the weather, and you will provide a",
+      "speaker": null
+    },
+    {
+      "start_seconds": 480.522,
+      "end_seconds": 483.356,
+      "start": "00:08:00.522",
+      "end": "00:08:03.356",
+      "text": "weather forecast based on that latitude and longitude,",
+      "speaker": null
+    },
+    {
+      "start_seconds": 485.136,
+      "end_seconds": 491.536,
+      "start": "00:08:05.136",
+      "end": "00:08:11.536",
+      "text": "and we used the action name and action path to inform the, the prompt.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 495.096,
+      "end_seconds": 500.448,
+      "start": "00:08:15.096",
+      "end": "00:08:20.448",
+      "text": "Here we've used numbers to list ordered steps, made clear the action name and",
+      "speaker": null
+    },
+    {
+      "start_seconds": 500.448,
+      "end_seconds": 503.336,
+      "start": "00:08:20.448",
+      "end": "00:08:23.336",
+      "text": "variable, and provided an additional note.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 506.736,
+      "end_seconds": 511.942,
+      "start": "00:08:26.736",
+      "end": "00:08:31.942",
+      "text": "Lastly, prompt engineering is always a process of iteration, iterating your",
+      "speaker": null
+    },
+    {
+      "start_seconds": 511.942,
+      "end_seconds": 514.476,
+      "start": "00:08:31.942",
+      "end": "00:08:34.476",
+      "text": "expectation toward the model output.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 516.316,
+      "end_seconds": 521.38,
+      "start": "00:08:36.316",
+      "end": "00:08:41.380",
+      "text": "Our advanced prompt engineering best practices in summary are to include ample",
+      "speaker": null
+    },
+    {
+      "start_seconds": 521.38,
+      "end_seconds": 526.182,
+      "start": "00:08:41.380",
+      "end": "00:08:46.182",
+      "text": "context, use delimiters, specify the steps required, provide examples, and",
+      "speaker": null
+    },
+    {
+      "start_seconds": 526.182,
+      "end_seconds": 529.406,
+      "start": "00:08:46.182",
+      "end": "00:08:49.406",
+      "text": "specify your output. I hope you found this helpful",
+      "speaker": null
+    }
+  ],
+  "paragraphs": [
+    {
+      "start_seconds": 1.04,
+      "end_seconds": 24.722,
+      "start": "00:00:01.040",
+      "end": "00:00:24.722",
+      "text": "Hi, everyone. My name is Diane, and today I'm going to be taking you through advanced prompt engineering. Hopefully you watched our Introduction to Prompt Engineering video or attended one of our ChatGPT Enterprise webinars. Ideally, you are already familiar with the basic concepts of prompt engineering. In this video, I will outline more advanced techniques and demonstrate how they can be used to achieve more precise",
+      "speaker": null
+    },
+    {
+      "start_seconds": 24.722,
+      "end_seconds": 27.049,
+      "start": "00:00:24.722",
+      "end": "00:00:27.049",
+      "text": "and nuanced responses. So let's get going.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 31.2,
+      "end_seconds": 48.64,
+      "start": "00:00:31.200",
+      "end": "00:00:48.640",
+      "text": "To review, prompt engineering is the process of designing and refining the language we use to get the best output from a large language model. Prompts provide ChatGPT with the relevant context, information, instructions, and examples to help it formulate the most relevant response.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 50.52,
+      "end_seconds": 75.367,
+      "start": "00:00:50.520",
+      "end": "00:01:15.367",
+      "text": "In our introduction to prompt engineering video, we talked about the three things a good prompt requires: context, role, and expectations. Context grounds the model in the information required to complete the task or answer the question at hand. Role allows it to adopt a persona based on its understanding of what a marketer does, or an engineer. An expectation helps the",
+      "speaker": null
+    },
+    {
+      "start_seconds": 75.367,
+      "end_seconds": 82.979,
+      "start": "00:01:15.367",
+      "end": "00:01:22.979",
+      "text": "model understand how to structure its output. Are you looking for a sentence, paragraphs, bullet points, JSON, et cetera?",
+      "speaker": null
+    },
+    {
+      "start_seconds": 85.76,
+      "end_seconds": 104.08,
+      "start": "00:01:25.760",
+      "end": "00:01:44.080",
+      "text": "I want to quickly talk about why prompting matters and how the words we choose steer the output that the model produces. You see here four relatively similar prompts which all have roughly the same context, but the desired output for each of them is different.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 104.14,
+      "end_seconds": 121.06,
+      "start": "00:01:44.140",
+      "end": "00:02:01.060",
+      "text": "So I hope this helps you see how working backwards from the output you're looking for to help inform how you prompt is really important. If you're looking for a full detailed biography of a president, you'll need to write your prompt in such a way that you're very specific.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 121.72,
+      "end_seconds": 140.5,
+      "start": "00:02:01.720",
+      "end": "00:02:20.500",
+      "text": "You can see this last prompt here, \"Write a section of a biography of the sixth President of the United States, focusing only on his first year in office.\" If you wanted that output, but you started with, \"Write a biography for each president of the United States,\" it's going to provide you with forty-six one-sentence summaries.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 140.95,
+      "end_seconds": 161.389,
+      "start": "00:02:20.950",
+      "end": "00:02:41.389",
+      "text": "So you really need to think about what you're looking to achieve and whether any single prompt can get you there, or if you need to break your prompt into a series of prompts. Let's dig into the prompt engineering techniques. I'm going to start with refreshing on why persona is important. Without adopting a persona, if we ask",
+      "speaker": null
+    },
+    {
+      "start_seconds": 161.389,
+      "end_seconds": 182.735,
+      "start": "00:02:41.389",
+      "end": "00:03:02.735",
+      "text": "ChatGPT to summarize perfume trends in India for the past three years, it will give us a pretty generic high-level summary of shifting consumer fragrance preferences. However, if we tell it that you are a marketing manager at a beauty company exploring new territories, um, and asking it to summarize perfume trends in India",
+      "speaker": null
+    },
+    {
+      "start_seconds": 182.735,
+      "end_seconds": 203.52,
+      "start": "00:03:02.735",
+      "end": "00:03:23.520",
+      "text": "for the past three years, it will provide a very targeted fragrance preference trend summary with details about sustainability and ingredients insights, online versus digital trends, key industry players. In summary, it will target the output towards a marketing manager, which is the persona we assigned it to.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 206.98,
+      "end_seconds": 231.897,
+      "start": "00:03:26.980",
+      "end": "00:03:51.897",
+      "text": "To talk about our first advance concept, delimiters. This is the idea of creating-- using, um, using something to create a logical break in the prompt. So here we've used quotations to really highlight the input text that we are asking to be translated. You can see the prompt says, \"Translate the text",
+      "speaker": null
+    },
+    {
+      "start_seconds": 231.897,
+      "end_seconds": 252.859,
+      "start": "00:03:51.897",
+      "end": "00:04:12.859",
+      "text": "delimited by triple quotes to French.\" Here is that text with the quotation delimiters, and the output provides us with a translation. The second key advanced topic I wanna talk about is step-by-step instructions, so really breaking down the processing of a prompt into concrete steps.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 254.52,
+      "end_seconds": 272.92,
+      "start": "00:04:14.520",
+      "end": "00:04:32.920",
+      "text": "Here we are telling the model that it will be given texts delimited by triple quotes, and we want it to start by reading the text, then provide feedback on grammar and structure, move on to rewriting the text with recommended edits, and finally translate the text into French and Spanish.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 274.02,
+      "end_seconds": 284.399,
+      "start": "00:04:34.020",
+      "end": "00:04:44.399",
+      "text": "We have broken down what could have been a paragraph explanation of our prompt into very distinct steps that will help the model achieve that.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 287.12,
+      "end_seconds": 310.72,
+      "start": "00:04:47.120",
+      "end": "00:05:10.720",
+      "text": "Moving on to few shot prompting. Few shot prompting actually provides an example within your prompt for ChatGPT to emulate. So in this prompt, we've used a couple of the advanced techniques. We are telling it, it will be provided with a text, that its task involves two steps that we've broken down into step-by-step instructions. The first will be to",
+      "speaker": null
+    },
+    {
+      "start_seconds": 310.72,
+      "end_seconds": 327.61,
+      "start": "00:05:10.720",
+      "end": "00:05:27.610",
+      "text": "summarize the text into one concise sentence. The second will be to translate that summary into French. We've given it more guidance in terms of creativity. We want it to not be very creative. And then we've used delimiters to provide the text to process.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 327.8,
+      "end_seconds": 336.58,
+      "start": "00:05:27.800",
+      "end": "00:05:36.580",
+      "text": "And last here, we've done what we call few shop prompting, which is actually giving it an example of something that has already been summarized and translated.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 339.7,
+      "end_seconds": 354.779,
+      "start": "00:05:39.700",
+      "end": "00:05:54.779",
+      "text": "Lastly, ChatGPT is a great prompt engineer, so you can use it to help you write your prompts. Here we've, uh, asked it to write a prompt that processes company ten K documentation, and you can see that the output has given us a very detailed prompt.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 358.18,
+      "end_seconds": 376.715,
+      "start": "00:05:58.180",
+      "end": "00:06:16.715",
+      "text": "I'd like to move on to how to prompt within GPTs. Obviously, it's very important within GPTs for the model to follow the instructions And so here, you can see that, uh, the prompt within GPTs is really broken up into different sections.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 377.536,
+      "end_seconds": 400.696,
+      "start": "00:06:17.536",
+      "end": "00:06:40.696",
+      "text": "Our key takeaways are to use section headers like context, instructions, example. Use spacing as well as delimiters to visually separate key parts of the input, and use formatting like markdown to help emphasize certain, uh, key headers, key pieces of information that the model should follow.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 402.696,
+      "end_seconds": 424.108,
+      "start": "00:06:42.696",
+      "end": "00:07:04.108",
+      "text": "Here's a good e-example of prompt engineering within a GPT. You might be creating a GPT for the HR team to answer questions. Instead of putting this block of text, ideally, you're breaking into context with markdown saying, \"You are a member of the HR team,\" and instructions that",
+      "speaker": null
+    },
+    {
+      "start_seconds": 424.108,
+      "end_seconds": 436.936,
+      "start": "00:07:04.108",
+      "end": "00:07:16.936",
+      "text": "inform the GPT that the user's question should be found in the knowledge document or should be found by browsing the web, and if it cannot be answered, the user should reach out to HR.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 440.496,
+      "end_seconds": 464.436,
+      "start": "00:07:20.496",
+      "end": "00:07:44.436",
+      "text": "You can see here some of those call outs. Next, when it comes to GPTs that are connected to external tools via custom actions, it's important to pay close attention to action names and parameters and to understand their inputs and outputs. So here in a GPT where we are getting information on latitude and longitude and getting a weather forecast,",
+      "speaker": null
+    },
+    {
+      "start_seconds": 465.996,
+      "end_seconds": 468.56600000000003,
+      "start": "00:07:45.996",
+      "end": "00:07:48.566",
+      "text": "we wanna pay attention to the action name and the action parameter.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 472.236,
+      "end_seconds": 491.536,
+      "start": "00:07:52.236",
+      "end": "00:08:11.536",
+      "text": "In so doing, we can add that information into the instructions. So we provide our context. A user will ask questions about the weather, and you will provide a weather forecast based on that latitude and longitude, and we used the action name and action path to inform the, the prompt.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 495.096,
+      "end_seconds": 503.336,
+      "start": "00:08:15.096",
+      "end": "00:08:23.336",
+      "text": "Here we've used numbers to list ordered steps, made clear the action name and variable, and provided an additional note.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 506.736,
+      "end_seconds": 529.406,
+      "start": "00:08:26.736",
+      "end": "00:08:49.406",
+      "text": "Lastly, prompt engineering is always a process of iteration, iterating your expectation toward the model output. Our advanced prompt engineering best practices in summary are to include ample context, use delimiters, specify the steps required, provide examples, and specify your output. I hope you found this helpful",
+      "speaker": null
+    }
+  ],
+  "statistics": {
+    "source_cues": 109,
+    "cleaned_cues": 109,
+    "paragraphs": 28,
+    "duplicate_cues_removed": 0
+  }
+}

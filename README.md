@@ -1,119 +1,124 @@
 # openai-tutorial-summary-automation
 
-## Phase 1 proof of concept
+Discover public OpenAI Academy resource videos, retrieve their public Vimeo
+captions, and create video and course summaries. Python and the standard library
+are sufficient; no additional packages are required.
 
-The first Vimeo transcript retrieval probe is implemented in `main.py`.
+## Setup
 
-Run it with:
-
-```bash
-python main.py --video-id 1030188354 --output-dir transcripts/original
-```
-
-The script:
-
-1. Downloads the public Vimeo video page.
-2. Extracts the player hash and loads the Vimeo player configuration.
-3. Finds public text tracks.
-4. Downloads the English track as VTT.
-5. Saves the VTT and retrieval metadata.
-
-### Confirmed Vimeo behavior
-
-- The public page is reachable.
-- The player configuration exposes a public `text_tracks` array.
-- The known video exposes English and several translated auto-generated tracks.
-- The English track is accessible through `captions.vimeo.com` as a signed VTT URL.
-- The signed track URL has an expiration, so it should be resolved and downloaded during each retrieval rather than stored as a permanent URL.
-- VTT timestamps and caption provenance are available.
-
-## Phase 2: transcript processing
-
-The transcript processor in `modules/transcript_processor.py` accepts VTT, SRT, or plain text.
-
-Run it against the retrieved proof-of-concept transcript:
-
-```bash
-python -m modules.transcript_processor transcripts/original/1030188354.vtt --output-dir transcripts/cleaned
-```
-
-The processor:
-
-- Removes VTT/SRT numbering, timing markup, and HTML tags.
-- Preserves timestamps and optional speaker labels.
-- Removes exact and overlapping duplicate cues.
-- Builds readable timestamped paragraphs.
-- Writes cleaned text and structured JSON under `transcripts/cleaned/`.
-
-## Module D: video summarization
-
-The summarizer in `modules/summarizer.py` sends a cleaned transcript to the OpenAI Responses API and produces:
-
-- An executive summary.
-- A detailed timestamped topic summary.
-- Key learning points.
-- Practical applications.
-- Important terminology.
-- Actual prompts and examples versus suggested prompts.
-- A timestamped outline.
-
-Add your API key to the repository `.env` file:
+Set `OPENAI_API_KEY` in the environment or in an ignored `.env` file at the
+repository root:
 
 ```dotenv
 OPENAI_API_KEY=your-api-key-here
 ```
 
-The `.env` file is ignored by Git. Then run the summarizer directly:
+Existing environment variables take precedence over `.env`. Optionally set
+`OPENAI_BASE_URL` to a compatible Responses API base URL. Summarization and
+synthesis default to `gpt-4.1-mini`; use `--model` to select another model.
+Discovery, retrieval, processing, cached summaries, and the test suite do not
+require an API key.
+
+## Commands
+
+Run commands from the repository root:
 
 ```bash
-python -m modules.summarizer transcripts/cleaned/1030188354.json --video-title "Introduction to Prompt Engineering"
+python main.py retrieve --video-id 1030188354 --output-dir transcripts/original
+python main.py process transcripts/original/1030188354.vtt --output-dir transcripts/cleaned
+python main.py summarize transcripts/cleaned/1030188354.json --video-title "Video title"
+python main.py discover "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/working-with-files"
+python main.py synthesize courses/working-with-files.json --summaries-dir summaries/videos
+python main.py run "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/working-with-files"
 ```
 
-Outputs are written to `summaries/videos/` as Markdown and JSON. Completed summaries are cached by transcript, model, and prompt so repeated runs do not call the API again.
+`retrieve` saves a VTT and its retrieval metadata under `transcripts/original/`.
+`process` accepts VTT, SRT, or plain text and writes cleaned text and structured
+JSON with timestamps under `transcripts/cleaned/`. `summarize` writes a JSON
+summary and Markdown under `summaries/videos/`. `discover` writes the course
+record under `courses/`; pass `--output` to choose another path. `synthesize`
+requires a video summary named `<video-id>.json` for every discovered video.
+Its `--output-dir` defaults to `summaries/courses/`.
 
-## Course discovery
+The complete `run` workflow discovers or reuses the course record, retrieves and
+processes each Vimeo transcript, summarizes each video, and synthesizes the
+course. It stops with an error identifying the video if captions are unavailable
+or inaccessible; it does not produce a partial course synthesis.
 
-Run the public Academy resource discovery with:
+Existing direct module commands remain available:
 
 ```bash
-python -m modules.course_discovery "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/chatgpt-basics"
+python -m modules.transcript_processor transcripts/original/1030188354.vtt
+python -m modules.summarizer transcripts/cleaned/1030188354.json --video-title "Video title"
+python -m modules.course_discovery "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/working-with-files"
+python -m modules.course_synthesis courses/working-with-files.json
 ```
 
-Pass a public OpenAI Academy resource URL as the argument. By default the result
-is written to `courses/<resource-slug>.json`; slug collisions use a unique
-suffix. Existing courses are identified by their Academy URL path (ignoring
-trailing slashes, query strings, and fragments), even if their file was renamed.
-If a result already exists, choose whether to rerun and overwrite it; the default
-is to skip without fetching. An unavailable prompt is an error. Use `--output`
-to select a different output path; an existing file there also requires
-confirmation.
-Videos are listed in content order with their title, Vimeo ID, embedded URL, and
-parent resource. Discovery reads the publicly accessible Academy page data; it
-does not authenticate or bypass access restrictions. It supports Plate content
-nodes of type `video`, `media_embed`, and `iframe` with a Vimeo `url` or `src`
-and an explicit `title`. When an embed has no title, discovery requests public
-Vimeo oEmbed metadata. If that metadata is unavailable or lacks a matching title,
-discovery fails without bypassing restrictions; unrecognized Vimeo nodes also
-fail explicitly. The `working-with-files` resource has been checked with a live
-Vimeo embed.
+## Course synthesis
 
-At the last live check the requested URL served the public text resource
-**ChatGPT fundamentals**, with no Vimeo references. The recorded result is
-therefore `no_vimeo_embeds_found`, not a list of videos; it does not establish
-whether a different or older course exists. Discovery is limited to the resource
-content returned by the page and does not follow links to other resources.
-Course-level synthesis is not implemented.
+Course synthesis uses the discovery metadata, discovered video titles, and
+individual transcript-derived summaries. It preserves course and video titles,
+includes individual summaries, learning objectives, shared concepts, learning
+points, applications, terminology, suggested next steps, connections, and a
+concise final summary. References include video IDs and source timestamps where
+available. Suggested prompts from video summaries are not used as source facts.
 
-Run the tests with:
+For a discovery file `courses/<course-slug>.json`, synthesis writes:
+
+- `summaries/courses/<course-slug>.json`
+- `summaries/courses/<course-slug>.md`
+- `summaries/courses/cache/<digest>.json`
+
+The model response is checked against a strict schema and references are checked
+against the supplied video summaries. As with all generated summaries, review
+the results against the source material.
+
+## Cache behavior
+
+`run` reuses an existing course discovery record by Academy URL path and does not
+refetch it. Use `discover` and confirm overwriting the existing record to refresh
+it. Discovery matches URLs ignoring trailing slashes, query strings, and fragments;
+different resources with the same slug get distinct output names.
+
+Retrieval reuses an existing VTT and matching metadata rather than requesting
+Vimeo again. If the cached transcript or metadata is incomplete or invalid,
+the command warns and asks whether to retrieve a replacement and overwrite both
+files. Declining or being unable to confirm stops the command without refreshing;
+failed download or transcript validation leaves the existing files unchanged.
+Remove both files for a particular video to fetch captions again without a
+prompt. Processing in `run` reuses cleaned output when the source content and
+processor version are unchanged.
+Video summary caches depend on transcript text, title, prompt, and model.
+Course synthesis caches depend on source metadata, transcript-derived summaries,
+prompt, schema, and model. Missing output files are recreated from valid caches
+without another API request. Changed inputs are processed or summarized again.
+
+## Discovery and Vimeo limitations
+
+Discovery reads public Academy resource data without authentication and does not
+follow links to other resources. It supports Plate `video`, `media_embed`, and
+`iframe` nodes with a Vimeo URL. Missing embed titles are obtained from public
+Vimeo oEmbed metadata; unsupported embeds or inaccessible metadata fail explicitly.
+Existing discovery files are identified by their Academy URL path, including if
+renamed. When using `discover`, an existing output requires confirmation to
+overwrite; if confirmation is unavailable, the command fails.
+
+The recorded `chatgpt-basics` resource has status `no_vimeo_embeds_found`.
+`run` explicitly reports that no Vimeo videos were found and skips retrieval,
+summarization, and synthesis; it makes no OpenAI API calls. This only describes
+the resource content discovered, not other linked or older resources.
+
+Retrieval depends on publicly accessible Vimeo player data and an English text
+track. Some videos are private, unavailable, restricted, or have no exposed
+English captions. Signed caption URLs expire and are resolved during retrieval;
+they are not stored for later use. Captions can be AI-generated and contain
+errors. No browser automation, access bypass, or third-party transcription
+fallback is provided.
+
+## Tests
+
+Tests mock OpenAI transports and require no live API key:
 
 ```bash
 python -m unittest discover -s tests -v
 ```
-
-### Authentication and limitations
-
-- This proof currently confirms the English public caption resource; no Vimeo account or API token was required.
-- Vimeo's official API may provide text-track access for owned or authorized videos, but that was not required for this public sample.
-- The available captions are AI-generated, so wording and segmentation may contain transcription errors.
-- Some videos may expose no public text tracks and should require browser automation or an authorized transcription fallback.
-

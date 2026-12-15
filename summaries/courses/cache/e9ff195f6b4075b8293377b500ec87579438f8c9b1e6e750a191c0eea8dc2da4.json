@@ -1,0 +1,195 @@
+{
+  "description": "This course, titled \"Working with files,\" focuses on how to upload and interact with files directly within ChatGPT. It demonstrates uploading files from local storage or cloud services such as Google Drive, how to enable these integrations, and how to query and tailor prompts to extract meaningful information from documents efficiently.",
+  "learning_objectives": [
+    {
+      "text": "Understand how to upload files directly into ChatGPT, including from local devices and connected cloud storage.",
+      "references": [
+        {
+          "video_id": "1116807602",
+          "timestamps": [
+            "00:00:06.285",
+            "00:00:32.755"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Learn how to enable cloud storage integrations by working with workspace administrators if the options are not visible.",
+      "references": [
+        {
+          "video_id": "1116807602",
+          "timestamps": [
+            "00:00:50.625",
+            "00:01:01.785"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Be able to query uploaded documents in ChatGPT to obtain concise summaries and key points.",
+      "references": [
+        {
+          "video_id": "1116807602",
+          "timestamps": [
+            "00:01:01.785",
+            "00:01:12.665"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Customize prompts related to uploaded files to obtain targeted, actionable insights tailored for specific use cases.",
+      "references": [
+        {
+          "video_id": "1116807602",
+          "timestamps": [
+            "00:01:25.365",
+            "00:01:45.895"
+          ]
+        }
+      ]
+    }
+  ],
+  "shared_concepts": [],
+  "combined_learning_points": [
+    {
+      "text": "ChatGPT supports direct file uploads alongside typed input, including from local and cloud sources.",
+      "references": [
+        {
+          "video_id": "1116807602",
+          "timestamps": [
+            "00:00:06.285",
+            "00:00:32.755"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Workspace administrators manage the enabling of cloud storage integrations to allow file uploads from platforms like Google Drive.",
+      "references": [
+        {
+          "video_id": "1116807602",
+          "timestamps": [
+            "00:00:50.625",
+            "00:01:01.785"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Uploaded documents can be queried to receive efficient summaries and key highlights.",
+      "references": [
+        {
+          "video_id": "1116807602",
+          "timestamps": [
+            "00:01:01.785",
+            "00:01:12.665"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Prompts can be tailored to extract relevant insights focusing on specific audience needs or actionable advice.",
+      "references": [
+        {
+          "video_id": "1116807602",
+          "timestamps": [
+            "00:01:25.365",
+            "00:01:45.895"
+          ]
+        }
+      ]
+    }
+  ],
+  "practical_applications": [
+    {
+      "text": "Quickly digest large onboarding guides or internal reports without having to read entire documents.",
+      "references": [
+        {
+          "video_id": "1116807602",
+          "timestamps": [
+            "00:01:01.785"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Generate focused summaries for new employee training and create actionable tips for early-stage employees.",
+      "references": [
+        {
+          "video_id": "1116807602",
+          "timestamps": [
+            "00:01:25.365",
+            "00:01:45.895"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Integrate cloud storage access to streamline uploading and working with files within ChatGPT.",
+      "references": [
+        {
+          "video_id": "1116807602",
+          "timestamps": [
+            "00:00:32.755",
+            "00:00:50.625"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Use ChatGPT to efficiently create practical insights and summaries from lengthy documents.",
+      "references": [
+        {
+          "video_id": "1116807602",
+          "timestamps": [
+            "00:01:01.785"
+          ]
+        }
+      ]
+    }
+  ],
+  "important_terminology": [
+    {
+      "term": "File attachment option",
+      "definition": "The feature in ChatGPT that allows users to upload a file directly from their device, similar to attaching a file in an email.",
+      "references": [
+        {
+          "video_id": "1116807602",
+          "timestamps": [
+            "00:00:15.105"
+          ]
+        }
+      ]
+    },
+    {
+      "term": "Cloud storage integration",
+      "definition": "The ability to connect and upload files directly from services like Google Drive, SharePoint, or OneDrive within ChatGPT.",
+      "references": [
+        {
+          "video_id": "1116807602",
+          "timestamps": [
+            "00:00:32.755",
+            "00:00:50.625"
+          ]
+        }
+      ]
+    }
+  ],
+  "recommended_next_steps": [
+    {
+      "text": "Explore uploading different types of documents to practice querying and customizing prompts for varying content.",
+      "references": []
+    },
+    {
+      "text": "Work with your workspace administrator to enable cloud storage integrations if not already accessible to enable seamless file uploads.",
+      "references": []
+    },
+    {
+      "text": "Experiment with creating tailored summaries and actionable advice prompts to best support your specific use cases, such as onboarding or reporting.",
+      "references": []
+    }
+  ],
+  "connections_and_overlaps": [],
+  "final_course_summary": "The \"Working with files\" course covers the process of uploading files into ChatGPT both from local devices and integrated cloud storage services. It explains how users can request summaries and targeted insights from these uploaded documents, enhancing productivity by quickly digesting large volumes of information. The course also highlights the role of workspace administrators in enabling cloud integrations and demonstrates how customized prompts can extract mission-critical, actionable knowledge tailored for users' needs."
+}

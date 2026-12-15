@@ -1,0 +1,181 @@
+WEBVTT
+
+1
+00:00:00.405 --> 00:00:00.695
+Chat.
+
+2
+00:00:00.775 --> 00:00:01.895
+GBT isn't just for typing.
+
+3
+00:00:02.355 --> 00:00:03.735
+You can upload files and work
+
+4
+00:00:03.735 --> 00:00:05.215
+with them directly in a conversation.
+
+5
+00:00:06.285 --> 00:00:08.155
+Let's say I've got a PDF onboarding guide,
+
+6
+00:00:08.295 --> 00:00:10.195
+and I want to quickly understand what's in it
+
+7
+00:00:10.195 --> 00:00:11.275
+without reading the whole thing.
+
+8
+00:00:11.925 --> 00:00:14.435
+There are a few ways I can upload a file to chat GBT.
+
+9
+00:00:15.105 --> 00:00:17.055
+Let's first see the direct file attachment option.
+
+10
+00:00:17.505 --> 00:00:19.935
+Think of this like attachment a file to an email.
+
+11
+00:00:20.945 --> 00:00:25.045
+I'll click the plus sign, then add photos and files
+
+12
+00:00:26.135 --> 00:00:28.475
+and choose a file directly from my desktop.
+
+13
+00:00:32.755 --> 00:00:34.255
+You may also see the option
+
+14
+00:00:34.355 --> 00:00:36.935
+to add the file directly from another internal
+
+15
+00:00:36.935 --> 00:00:38.055
+system like Google Drive.
+
+16
+00:00:38.885 --> 00:00:41.045
+I see here that I've already connected my Google Drive,
+
+17
+00:00:41.225 --> 00:00:44.085
+so I can search for the Google Doc directly rather than
+
+18
+00:00:44.085 --> 00:00:45.925
+having to download and re-upload it.
+
+19
+00:00:50.625 --> 00:00:51.845
+If you don't see the option
+
+20
+00:00:51.865 --> 00:00:54.405
+to upload directly from something like Google Drive,
+
+21
+00:00:54.575 --> 00:00:56.165
+SharePoint, or OneDrive,
+
+22
+00:00:56.555 --> 00:00:58.685
+contact your workspace administrator if
+
+23
+00:00:58.685 --> 00:00:59.805
+you'd like to enable this feature.
+
+24
+00:01:01.785 --> 00:01:03.725
+Now I'm going to ask a question about
+
+25
+00:01:03.865 --> 00:01:05.005
+the file that I uploaded.
+
+26
+00:01:06.435 --> 00:01:07.735
+I'm going to ask chat GPT
+
+27
+00:01:07.755 --> 00:01:09.815
+to summarize this document in five bullet
+
+28
+00:01:09.815 --> 00:01:12.595
+points in just a few seconds.
+
+29
+00:01:12.665 --> 00:01:14.315
+Chat. GPT pulls out the highlights.
+
+30
+00:01:15.105 --> 00:01:17.755
+It's a fast way to digest long documents, perfect
+
+31
+00:01:17.855 --> 00:01:20.595
+for internal guides, reports, or training materials.
+
+32
+00:01:25.365 --> 00:01:26.985
+Now, let's say I'm using this as part
+
+33
+00:01:26.985 --> 00:01:28.225
+of a new hire experience.
+
+34
+00:01:28.945 --> 00:01:30.545
+I can tailor the prompt a little bit more.
+
+35
+00:01:32.375 --> 00:01:33.985
+I'll say I'm creating a getting started
+
+36
+00:01:33.985 --> 00:01:35.025
+guide for new employees.
+
+37
+00:01:35.785 --> 00:01:37.625
+Summarize this document with a focus on
+
+38
+00:01:37.625 --> 00:01:39.505
+what someone would need to know in their first week
+
+39
+00:01:39.885 --> 00:01:42.065
+and suggest three tips they could apply right away.
+
+40
+00:01:45.895 --> 00:01:47.465
+This output is much more specific.
+
+41
+00:01:48.055 --> 00:01:50.585
+It's reframed with a new employee in mind
+
+42
+00:01:51.005 --> 00:01:52.585
+and includes practical tips.
+
+43
+00:01:53.715 --> 00:01:56.285
+Uploading a file and providing a clear prompt is one
+
+44
+00:01:56.285 --> 00:01:58.445
+of the most effective ways to extract the information
+
+45
+00:01:58.445 --> 00:01:59.765
+that's most relevant to your goals.

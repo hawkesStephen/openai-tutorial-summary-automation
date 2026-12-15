@@ -1,0 +1,19 @@
+[00:00:00.405] Chat. GBT isn't just for typing. You can upload files and work with them directly in a conversation.
+
+[00:00:06.285] Let's say I've got a PDF onboarding guide, and I want to quickly understand what's in it without reading the whole thing. There are a few ways I can upload a file to chat GBT.
+
+[00:00:15.105] Let's first see the direct file attachment option. Think of this like attachment a file to an email. I'll click the plus sign, then add photos and files and choose a file directly from my desktop.
+
+[00:00:32.755] You may also see the option to add the file directly from another internal system like Google Drive. I see here that I've already connected my Google Drive, so I can search for the Google Doc directly rather than having to download and re-upload it.
+
+[00:00:50.625] If you don't see the option to upload directly from something like Google Drive, SharePoint, or OneDrive, contact your workspace administrator if you'd like to enable this feature.
+
+[00:01:01.785] Now I'm going to ask a question about the file that I uploaded. I'm going to ask chat GPT to summarize this document in five bullet points in just a few seconds.
+
+[00:01:12.665] Chat. GPT pulls out the highlights. It's a fast way to digest long documents, perfect for internal guides, reports, or training materials.
+
+[00:01:25.365] Now, let's say I'm using this as part of a new hire experience. I can tailor the prompt a little bit more. I'll say I'm creating a getting started guide for new employees.
+
+[00:01:35.785] Summarize this document with a focus on what someone would need to know in their first week and suggest three tips they could apply right away.
+
+[00:01:45.895] This output is much more specific. It's reframed with a new employee in mind and includes practical tips. Uploading a file and providing a clear prompt is one of the most effective ways to extract the information that's most relevant to your goals.

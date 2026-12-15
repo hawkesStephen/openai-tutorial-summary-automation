@@ -1,0 +1,18 @@
+{
+  "course": {
+    "title": "Working with files",
+    "url": "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/working-with-files"
+  },
+  "status": "videos_found",
+  "videos": [
+    {
+      "title": "Uploading a File to ChatGPT",
+      "id": "1116807602",
+      "url": "https://vimeo.com/1116807602?share=copy",
+      "parent_course": {
+        "title": "Working with files",
+        "url": "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/working-with-files"
+      }
+    }
+  ]
+}

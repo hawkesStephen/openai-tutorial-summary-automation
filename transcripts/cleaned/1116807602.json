@@ -1,0 +1,457 @@
+{
+  "source": "transcripts\\original\\1116807602.vtt",
+  "source_sha256": "a97f68a54ecfefc06995797c2f50b0c066e91b2cf0a229414f11655b74973f5b",
+  "processor_version": 1,
+  "source_format": "vtt",
+  "cleaned_text": "transcripts\\cleaned\\1116807602.txt",
+  "cues": [
+    {
+      "start_seconds": 0.405,
+      "end_seconds": 0.695,
+      "start": "00:00:00.405",
+      "end": "00:00:00.695",
+      "text": "Chat.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 0.775,
+      "end_seconds": 1.895,
+      "start": "00:00:00.775",
+      "end": "00:00:01.895",
+      "text": "GBT isn't just for typing.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 2.355,
+      "end_seconds": 3.735,
+      "start": "00:00:02.355",
+      "end": "00:00:03.735",
+      "text": "You can upload files and work",
+      "speaker": null
+    },
+    {
+      "start_seconds": 3.735,
+      "end_seconds": 5.215,
+      "start": "00:00:03.735",
+      "end": "00:00:05.215",
+      "text": "with them directly in a conversation.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 6.285,
+      "end_seconds": 8.155,
+      "start": "00:00:06.285",
+      "end": "00:00:08.155",
+      "text": "Let's say I've got a PDF onboarding guide,",
+      "speaker": null
+    },
+    {
+      "start_seconds": 8.295,
+      "end_seconds": 10.195,
+      "start": "00:00:08.295",
+      "end": "00:00:10.195",
+      "text": "and I want to quickly understand what's in it",
+      "speaker": null
+    },
+    {
+      "start_seconds": 10.195,
+      "end_seconds": 11.275,
+      "start": "00:00:10.195",
+      "end": "00:00:11.275",
+      "text": "without reading the whole thing.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 11.925,
+      "end_seconds": 14.435,
+      "start": "00:00:11.925",
+      "end": "00:00:14.435",
+      "text": "There are a few ways I can upload a file to chat GBT.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 15.105,
+      "end_seconds": 17.055,
+      "start": "00:00:15.105",
+      "end": "00:00:17.055",
+      "text": "Let's first see the direct file attachment option.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 17.505,
+      "end_seconds": 19.935,
+      "start": "00:00:17.505",
+      "end": "00:00:19.935",
+      "text": "Think of this like attachment a file to an email.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 20.945,
+      "end_seconds": 25.045,
+      "start": "00:00:20.945",
+      "end": "00:00:25.045",
+      "text": "I'll click the plus sign, then add photos and files",
+      "speaker": null
+    },
+    {
+      "start_seconds": 26.135,
+      "end_seconds": 28.475,
+      "start": "00:00:26.135",
+      "end": "00:00:28.475",
+      "text": "and choose a file directly from my desktop.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 32.755,
+      "end_seconds": 34.255,
+      "start": "00:00:32.755",
+      "end": "00:00:34.255",
+      "text": "You may also see the option",
+      "speaker": null
+    },
+    {
+      "start_seconds": 34.355,
+      "end_seconds": 36.935,
+      "start": "00:00:34.355",
+      "end": "00:00:36.935",
+      "text": "to add the file directly from another internal",
+      "speaker": null
+    },
+    {
+      "start_seconds": 36.935,
+      "end_seconds": 38.055,
+      "start": "00:00:36.935",
+      "end": "00:00:38.055",
+      "text": "system like Google Drive.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 38.885,
+      "end_seconds": 41.045,
+      "start": "00:00:38.885",
+      "end": "00:00:41.045",
+      "text": "I see here that I've already connected my Google Drive,",
+      "speaker": null
+    },
+    {
+      "start_seconds": 41.225,
+      "end_seconds": 44.085,
+      "start": "00:00:41.225",
+      "end": "00:00:44.085",
+      "text": "so I can search for the Google Doc directly rather than",
+      "speaker": null
+    },
+    {
+      "start_seconds": 44.085,
+      "end_seconds": 45.925,
+      "start": "00:00:44.085",
+      "end": "00:00:45.925",
+      "text": "having to download and re-upload it.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 50.625,
+      "end_seconds": 51.845,
+      "start": "00:00:50.625",
+      "end": "00:00:51.845",
+      "text": "If you don't see the option",
+      "speaker": null
+    },
+    {
+      "start_seconds": 51.865,
+      "end_seconds": 54.405,
+      "start": "00:00:51.865",
+      "end": "00:00:54.405",
+      "text": "to upload directly from something like Google Drive,",
+      "speaker": null
+    },
+    {
+      "start_seconds": 54.575,
+      "end_seconds": 56.165,
+      "start": "00:00:54.575",
+      "end": "00:00:56.165",
+      "text": "SharePoint, or OneDrive,",
+      "speaker": null
+    },
+    {
+      "start_seconds": 56.555,
+      "end_seconds": 58.685,
+      "start": "00:00:56.555",
+      "end": "00:00:58.685",
+      "text": "contact your workspace administrator if",
+      "speaker": null
+    },
+    {
+      "start_seconds": 58.685,
+      "end_seconds": 59.805,
+      "start": "00:00:58.685",
+      "end": "00:00:59.805",
+      "text": "you'd like to enable this feature.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 61.785,
+      "end_seconds": 63.725,
+      "start": "00:01:01.785",
+      "end": "00:01:03.725",
+      "text": "Now I'm going to ask a question about",
+      "speaker": null
+    },
+    {
+      "start_seconds": 63.865,
+      "end_seconds": 65.005,
+      "start": "00:01:03.865",
+      "end": "00:01:05.005",
+      "text": "the file that I uploaded.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 66.435,
+      "end_seconds": 67.735,
+      "start": "00:01:06.435",
+      "end": "00:01:07.735",
+      "text": "I'm going to ask chat GPT",
+      "speaker": null
+    },
+    {
+      "start_seconds": 67.755,
+      "end_seconds": 69.815,
+      "start": "00:01:07.755",
+      "end": "00:01:09.815",
+      "text": "to summarize this document in five bullet",
+      "speaker": null
+    },
+    {
+      "start_seconds": 69.815,
+      "end_seconds": 72.595,
+      "start": "00:01:09.815",
+      "end": "00:01:12.595",
+      "text": "points in just a few seconds.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 72.66499999999999,
+      "end_seconds": 74.315,
+      "start": "00:01:12.665",
+      "end": "00:01:14.315",
+      "text": "Chat. GPT pulls out the highlights.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 75.105,
+      "end_seconds": 77.755,
+      "start": "00:01:15.105",
+      "end": "00:01:17.755",
+      "text": "It's a fast way to digest long documents, perfect",
+      "speaker": null
+    },
+    {
+      "start_seconds": 77.855,
+      "end_seconds": 80.595,
+      "start": "00:01:17.855",
+      "end": "00:01:20.595",
+      "text": "for internal guides, reports, or training materials.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 85.365,
+      "end_seconds": 86.985,
+      "start": "00:01:25.365",
+      "end": "00:01:26.985",
+      "text": "Now, let's say I'm using this as part",
+      "speaker": null
+    },
+    {
+      "start_seconds": 86.985,
+      "end_seconds": 88.225,
+      "start": "00:01:26.985",
+      "end": "00:01:28.225",
+      "text": "of a new hire experience.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 88.945,
+      "end_seconds": 90.545,
+      "start": "00:01:28.945",
+      "end": "00:01:30.545",
+      "text": "I can tailor the prompt a little bit more.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 92.375,
+      "end_seconds": 93.985,
+      "start": "00:01:32.375",
+      "end": "00:01:33.985",
+      "text": "I'll say I'm creating a getting started",
+      "speaker": null
+    },
+    {
+      "start_seconds": 93.985,
+      "end_seconds": 95.025,
+      "start": "00:01:33.985",
+      "end": "00:01:35.025",
+      "text": "guide for new employees.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 95.785,
+      "end_seconds": 97.625,
+      "start": "00:01:35.785",
+      "end": "00:01:37.625",
+      "text": "Summarize this document with a focus on",
+      "speaker": null
+    },
+    {
+      "start_seconds": 97.625,
+      "end_seconds": 99.505,
+      "start": "00:01:37.625",
+      "end": "00:01:39.505",
+      "text": "what someone would need to know in their first week",
+      "speaker": null
+    },
+    {
+      "start_seconds": 99.88499999999999,
+      "end_seconds": 102.065,
+      "start": "00:01:39.885",
+      "end": "00:01:42.065",
+      "text": "and suggest three tips they could apply right away.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 105.89500000000001,
+      "end_seconds": 107.465,
+      "start": "00:01:45.895",
+      "end": "00:01:47.465",
+      "text": "This output is much more specific.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 108.055,
+      "end_seconds": 110.58500000000001,
+      "start": "00:01:48.055",
+      "end": "00:01:50.585",
+      "text": "It's reframed with a new employee in mind",
+      "speaker": null
+    },
+    {
+      "start_seconds": 111.005,
+      "end_seconds": 112.58500000000001,
+      "start": "00:01:51.005",
+      "end": "00:01:52.585",
+      "text": "and includes practical tips.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 113.715,
+      "end_seconds": 116.285,
+      "start": "00:01:53.715",
+      "end": "00:01:56.285",
+      "text": "Uploading a file and providing a clear prompt is one",
+      "speaker": null
+    },
+    {
+      "start_seconds": 116.285,
+      "end_seconds": 118.445,
+      "start": "00:01:56.285",
+      "end": "00:01:58.445",
+      "text": "of the most effective ways to extract the information",
+      "speaker": null
+    },
+    {
+      "start_seconds": 118.445,
+      "end_seconds": 119.765,
+      "start": "00:01:58.445",
+      "end": "00:01:59.765",
+      "text": "that's most relevant to your goals.",
+      "speaker": null
+    }
+  ],
+  "paragraphs": [
+    {
+      "start_seconds": 0.405,
+      "end_seconds": 5.215,
+      "start": "00:00:00.405",
+      "end": "00:00:05.215",
+      "text": "Chat. GBT isn't just for typing. You can upload files and work with them directly in a conversation.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 6.285,
+      "end_seconds": 14.435,
+      "start": "00:00:06.285",
+      "end": "00:00:14.435",
+      "text": "Let's say I've got a PDF onboarding guide, and I want to quickly understand what's in it without reading the whole thing. There are a few ways I can upload a file to chat GBT.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 15.105,
+      "end_seconds": 28.475,
+      "start": "00:00:15.105",
+      "end": "00:00:28.475",
+      "text": "Let's first see the direct file attachment option. Think of this like attachment a file to an email. I'll click the plus sign, then add photos and files and choose a file directly from my desktop.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 32.755,
+      "end_seconds": 45.925,
+      "start": "00:00:32.755",
+      "end": "00:00:45.925",
+      "text": "You may also see the option to add the file directly from another internal system like Google Drive. I see here that I've already connected my Google Drive, so I can search for the Google Doc directly rather than having to download and re-upload it.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 50.625,
+      "end_seconds": 59.805,
+      "start": "00:00:50.625",
+      "end": "00:00:59.805",
+      "text": "If you don't see the option to upload directly from something like Google Drive, SharePoint, or OneDrive, contact your workspace administrator if you'd like to enable this feature.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 61.785,
+      "end_seconds": 72.595,
+      "start": "00:01:01.785",
+      "end": "00:01:12.595",
+      "text": "Now I'm going to ask a question about the file that I uploaded. I'm going to ask chat GPT to summarize this document in five bullet points in just a few seconds.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 72.66499999999999,
+      "end_seconds": 80.595,
+      "start": "00:01:12.665",
+      "end": "00:01:20.595",
+      "text": "Chat. GPT pulls out the highlights. It's a fast way to digest long documents, perfect for internal guides, reports, or training materials.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 85.365,
+      "end_seconds": 95.025,
+      "start": "00:01:25.365",
+      "end": "00:01:35.025",
+      "text": "Now, let's say I'm using this as part of a new hire experience. I can tailor the prompt a little bit more. I'll say I'm creating a getting started guide for new employees.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 95.785,
+      "end_seconds": 102.065,
+      "start": "00:01:35.785",
+      "end": "00:01:42.065",
+      "text": "Summarize this document with a focus on what someone would need to know in their first week and suggest three tips they could apply right away.",
+      "speaker": null
+    },
+    {
+      "start_seconds": 105.89500000000001,
+      "end_seconds": 119.765,
+      "start": "00:01:45.895",
+      "end": "00:01:59.765",
+      "text": "This output is much more specific. It's reframed with a new employee in mind and includes practical tips. Uploading a file and providing a clear prompt is one of the most effective ways to extract the information that's most relevant to your goals.",
+      "speaker": null
+    }
+  ],
+  "statistics": {
+    "source_cues": 45,
+    "cleaned_cues": 45,
+    "paragraphs": 10,
+    "duplicate_cues_removed": 0
+  }
+}

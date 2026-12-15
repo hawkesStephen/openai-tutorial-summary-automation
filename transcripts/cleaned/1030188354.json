@@ -1,5 +1,7 @@
 {
   "source": "transcripts\\original\\1030188354.vtt",
+  "source_sha256": "9c9c4ae409dd945da4afe545aa98c77c4ef0ef22355c84f18e2fb75a133e5693",
+  "processor_version": 1,
   "source_format": "vtt",
   "cleaned_text": "transcripts\\cleaned\\1030188354.txt",
   "cues": [

@@ -1,0 +1,324 @@
+{
+  "executive_summary": "This video on advanced prompt engineering covers techniques to design precise prompts that yield targeted outputs from language models like ChatGPT. Key methods discussed include using context, role/persona, expectations, delimiters, step-by-step instructions, few-shot prompting with examples, and prompt structuring within GPT interfaces. The video emphasizes iterating prompts based on desired outputs and gives detailed guidance on applying these advanced techniques to obtain nuanced, role-specific, and well-structured responses.",
+  "detailed_summary": [
+    {
+      "topic": "Introduction to Advanced Prompt Engineering",
+      "explanation": "The presenter introduces advanced prompt engineering techniques building upon the basics of prompt design covered in prior videos. Advanced prompting aims to produce more precise and nuanced language model responses by refining prompt elements.",
+      "timestamps": [
+        "00:00:01.040"
+      ]
+    },
+    {
+      "topic": "Review of Basic Prompt Components",
+      "explanation": "A good prompt contains context (information for the task), a role (persona the model takes), and expectations (how the output should be structured). These components guide the model to deliver relevant responses.",
+      "timestamps": [
+        "00:00:31.200",
+        "00:00:50.520",
+        "00:01:15.367"
+      ]
+    },
+    {
+      "topic": "Importance of Output-Focused Prompting",
+      "explanation": "The video emphasizes working backwards from the desired output to carefully craft prompts. For example, asking for a detailed biography section requires more specific prompting than a general biography request.",
+      "timestamps": [
+        "00:01:25.760",
+        "00:01:44.140",
+        "00:02:01.720"
+      ]
+    },
+    {
+      "topic": "Using Persona to Target Responses",
+      "explanation": "Assigning a persona to the model, such as a marketing manager, helps tailor responses to specific needs and viewpoints. For instance, summarizing perfume trends as a marketing manager yields more actionable insights than a generic summary.",
+      "timestamps": [
+        "00:02:20.950",
+        "00:02:41.389",
+        "00:03:26.980"
+      ]
+    },
+    {
+      "topic": "Delimiters in Prompts",
+      "explanation": "Using delimiters like triple quotes to clearly mark input text in prompts creates logical breaks and helps the model understand which text to process, improving accuracy of tasks like translation.",
+      "timestamps": [
+        "00:03:26.980",
+        "00:03:51.897"
+      ]
+    },
+    {
+      "topic": "Step-by-Step Instructions",
+      "explanation": "Breaking down complex prompt tasks into explicit ordered steps guides the model through processing, editing, and translating text, resulting in better-managed outputs.",
+      "timestamps": [
+        "00:04:14.520",
+        "00:04:34.020",
+        "00:04:47.120"
+      ]
+    },
+    {
+      "topic": "Few-Shot Prompting",
+      "explanation": "Providing examples within the prompt that model can emulate enhances understanding of the task. This method was demonstrated by giving summarization and translation steps along with an example summary and translation.",
+      "timestamps": [
+        "00:04:47.120",
+        "00:05:10.720",
+        "00:05:27.800",
+        "00:05:39.700"
+      ]
+    },
+    {
+      "topic": "Using ChatGPT to Engineer Prompts",
+      "explanation": "ChatGPT itself can be used to generate detailed, effective prompts for specific complex tasks, such as processing company ten K documentation.",
+      "timestamps": [
+        "00:05:39.700",
+        "00:05:58.180"
+      ]
+    },
+    {
+      "topic": "Prompt Engineering Within GPTs",
+      "explanation": "When creating GPTs (customized ChatGPT instances), prompts should be well-structured with clearly separated sections (e.g., context, instructions, examples) using spacing, delimiters, and markdown formatting to emphasize components and improve model compliance.",
+      "timestamps": [
+        "00:05:58.180",
+        "00:06:17.536",
+        "00:06:42.696",
+        "00:07:04.108"
+      ]
+    },
+    {
+      "topic": "Prompting GPTs Connected to External Tools",
+      "explanation": "For GPTs integrated with external tools via custom actions, it's important to include precise action names and parameters within the prompt, instructing the model how to use these inputs and outputs effectively.",
+      "timestamps": [
+        "00:07:20.496",
+        "00:07:45.996",
+        "00:08:15.096",
+        "00:08:26.736"
+      ]
+    },
+    {
+      "topic": "Iterative Process of Prompt Engineering",
+      "explanation": "Prompt engineering requires iterative refinement of expectations and prompt design. Best practices include including ample context, using delimiters, specifying process steps, providing examples, and clearly defining the desired output.",
+      "timestamps": [
+        "00:08:26.736",
+        "00:08:43.000"
+      ]
+    }
+  ],
+  "key_learning_points": [
+    "Effective prompts combine context, role/persona, and clear expectations to guide model output.",
+    "Working backwards from the desired output helps in crafting precise prompts.",
+    "Using delimiters like triple quotes marks input clearly for tasks such as translation.",
+    "Breaking complex instructions into step-by-step formats improves model performance.",
+    "Few-shot prompting with examples guides the model toward the desired response style.",
+    "Structuring prompts in GPTs with headers, spacing, and markdown formats enhances instruction clarity.",
+    "Prompting GPTs that interact with external tools requires including action details within prompts.",
+    "Prompt engineering is an iterative process focusing on refining prompts to improve outputs."
+  ],
+  "practical_applications": [
+    "Tailoring marketing insights by assigning accurate personas in prompts.",
+    "Translating and editing text by using delimiters and stepwise instructions.",
+    "Creating multi-step workflows within a single prompt for complex tasks.",
+    "Developing knowledge base GPTs for teams with structured prompt sections.",
+    "Integrating external APIs or tools in GPT workflows by specifying action parameters.",
+    "Utilizing ChatGPT itself as a prompt generation assistant for complex scenarios."
+  ],
+  "important_terminology": [
+    {
+      "term": "Prompt Engineering",
+      "definition": "The process of designing and refining the language used to query large language models to obtain high-quality and relevant outputs.",
+      "timestamps": [
+        "00:00:31.200"
+      ]
+    },
+    {
+      "term": "Context",
+      "definition": "Background information or data provided within the prompt to ground the model in the task at hand.",
+      "timestamps": [
+        "00:00:50.520"
+      ]
+    },
+    {
+      "term": "Role (or Persona)",
+      "definition": "The persona or character assigned to the AI model, influencing the perspective and style of its response.",
+      "timestamps": [
+        "00:00:50.520"
+      ]
+    },
+    {
+      "term": "Expectation",
+      "definition": "Instructions about the output format and style the model should produce, such as bullet points or paragraphs.",
+      "timestamps": [
+        "00:01:15.367"
+      ]
+    },
+    {
+      "term": "Delimiters",
+      "definition": "Symbols (like triple quotes) used to visibly mark the beginning and end of input sections in prompts.",
+      "timestamps": [
+        "00:03:26.980"
+      ]
+    },
+    {
+      "term": "Step-by-Step Instructions",
+      "definition": "Explicit sequential commands given in a prompt to guide a complex process in discrete stages.",
+      "timestamps": [
+        "00:04:14.520"
+      ]
+    },
+    {
+      "term": "Few-Shot Prompting",
+      "definition": "A prompting technique that includes one or more examples in the prompt to demonstrate the desired response style or format.",
+      "timestamps": [
+        "00:04:47.120"
+      ]
+    },
+    {
+      "term": "GPTs",
+      "definition": "Customized versions or applications of the GPT model supporting specific tasks or integrated with external tools.",
+      "timestamps": [
+        "00:05:58.180"
+      ]
+    },
+    {
+      "term": "Custom Actions",
+      "definition": "External functions or API calls integrated into GPTs that the model can invoke using defined action names and parameters.",
+      "timestamps": [
+        "00:07:20.496"
+      ]
+    }
+  ],
+  "prompts_and_examples": {
+    "actual_prompts": [
+      {
+        "prompt": "\"Write a section of a biography of the sixth President of the United States, focusing only on his first year in office.\"",
+        "timestamps": [
+          "00:02:01.720"
+        ],
+        "context": "Illustrates the importance of specificity in prompts to obtain detailed output."
+      },
+      {
+        "prompt": "\"Translate the text delimited by triple quotes to French.\"",
+        "timestamps": [
+          "00:03:51.897"
+        ],
+        "context": "Shows use of delimiters to mark input text for translation."
+      },
+      {
+        "prompt": "\"You are a marketing manager at a beauty company exploring new territories. Summarize perfume trends in India for the past three years.\"",
+        "timestamps": [
+          "00:02:41.389",
+          "00:03:02.735"
+        ],
+        "context": "Assigning a role/persona to target output for specific audience needs."
+      },
+      {
+        "prompt": "\"You will be provided with a text delimited by triple quotes. Step 1: Read the text and provide feedback on grammar and structure. Step 2: Rewrite the text with your recommended edits. Step 3: Translate the text into French and Spanish.\"",
+        "timestamps": [
+          "00:04:14.520",
+          "00:04:34.020"
+        ],
+        "context": "Step-by-step instructions for multi-phase text processing."
+      },
+      {
+        "prompt": "\"Summarize the text into one concise sentence. Translate that summary into French. Be not very creative. Text is delimited by triple quotes.\"",
+        "timestamps": [
+          "00:05:10.720",
+          "00:05:27.800"
+        ],
+        "context": "Few-shot prompting with stepwise instructions and delimiters."
+      },
+      {
+        "prompt": "\"Write a prompt that processes company ten K documentation.\"",
+        "timestamps": [
+          "00:05:39.700",
+          "00:05:58.180"
+        ],
+        "context": "Example of using ChatGPT to generate complex prompts."
+      },
+      {
+        "prompt": "\"You are a member of the HR team. User's questions should be answered using the knowledge document or web browsing. If no answer, instruct the user to reach out to HR.\"",
+        "timestamps": [
+          "00:06:42.696",
+          "00:07:04.108"
+        ],
+        "context": "Structuring prompt within GPT for a specific department use."
+      },
+      {
+        "prompt": "\"Context: User will ask questions about the weather. Instructions: Provide weather forecast based on latitude and longitude using action name and parameter. Steps: 1) Capture latitude and longitude, 2) Return weather forecast.\"",
+        "timestamps": [
+          "00:07:20.496",
+          "00:07:45.996",
+          "00:08:15.096"
+        ],
+        "context": "Prompt design for GPT integrated with external tool actions."
+      }
+    ],
+    "actual_examples": [
+      "A targeted summary of perfume trends focusing on sustainability, ingredient insights, and key market players when the model is assigned a marketing manager persona.",
+      "Translation of a French text delimited by triple quotes yielding precise language conversion.",
+      "A concise single-sentence summary followed by its French translation as guided by few-shot prompting.",
+      "A detailed prompt produced by ChatGPT for processing company ten K documents."
+    ],
+    "suggested_prompts": [
+      "Include ample context, role, and expectations explicitly when designing prompts.",
+      "Use delimiters like triple quotes to separate input text clearly.",
+      "Break down tasks into step-by-step instructions to aid model processing.",
+      "Provide examples of desired outputs within the prompt using few-shot prompting.",
+      "When creating GPTs, use markdown and spacing to structure prompt sections.",
+      "Include action names and parameters clearly when working with GPTs linked to external tools.",
+      "Iterate prompt wording and structure to improve output relevance and detail."
+    ]
+  },
+  "timestamped_outline": [
+    {
+      "section": "Introduction to Advanced Prompt Engineering",
+      "start": "00:00:01.040",
+      "summary": "Overview of advanced techniques building upon basic prompt engineering concepts."
+    },
+    {
+      "section": "Review of Basic Components: Context, Role, Expectations",
+      "start": "00:00:31.200",
+      "summary": "Defines essential prompt elements guiding model output."
+    },
+    {
+      "section": "Output-Driven Prompt Design",
+      "start": "00:01:25.760",
+      "summary": "How specifying desired output influences prompt construction."
+    },
+    {
+      "section": "Using Persona for Targeted Responses",
+      "start": "00:02:20.950",
+      "summary": "Assigning personas to tailor model output to user needs."
+    },
+    {
+      "section": "Delimiters to Mark Input",
+      "start": "00:03:26.980",
+      "summary": "Using symbols like triple quotes to clearly separate input text."
+    },
+    {
+      "section": "Step-by-Step Instructions",
+      "start": "00:04:14.520",
+      "summary": "Breaking complex prompts into concrete sequential steps."
+    },
+    {
+      "section": "Few-Shot Prompting with Examples",
+      "start": "00:04:47.120",
+      "summary": "Providing example outputs inside prompts to guide model behavior."
+    },
+    {
+      "section": "Using ChatGPT to Write Prompts",
+      "start": "00:05:39.700",
+      "summary": "Leveraging the model to generate effective prompts."
+    },
+    {
+      "section": "Prompt Engineering Within GPTs",
+      "start": "00:05:58.180",
+      "summary": "Structuring prompts with markdown and sections for GPT apps."
+    },
+    {
+      "section": "Integration with External Tools",
+      "start": "00:07:20.496",
+      "summary": "Including action names and parameters for APIs in prompts."
+    },
+    {
+      "section": "Iterative Refinement of Prompts",
+      "start": "00:08:26.736",
+      "summary": "Continuous improvement of prompts for better outputs."
+    }
+  ]
+}

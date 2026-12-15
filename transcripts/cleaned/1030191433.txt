@@ -1,0 +1,55 @@
+[00:00:01.040] Hi, everyone. My name is Diane, and today I'm going to be taking you through advanced prompt engineering. Hopefully you watched our Introduction to Prompt Engineering video or attended one of our ChatGPT Enterprise webinars. Ideally, you are already familiar with the basic concepts of prompt engineering. In this video, I will outline more advanced techniques and demonstrate how they can be used to achieve more precise
+
+[00:00:24.722] and nuanced responses. So let's get going.
+
+[00:00:31.200] To review, prompt engineering is the process of designing and refining the language we use to get the best output from a large language model. Prompts provide ChatGPT with the relevant context, information, instructions, and examples to help it formulate the most relevant response.
+
+[00:00:50.520] In our introduction to prompt engineering video, we talked about the three things a good prompt requires: context, role, and expectations. Context grounds the model in the information required to complete the task or answer the question at hand. Role allows it to adopt a persona based on its understanding of what a marketer does, or an engineer. An expectation helps the
+
+[00:01:15.367] model understand how to structure its output. Are you looking for a sentence, paragraphs, bullet points, JSON, et cetera?
+
+[00:01:25.760] I want to quickly talk about why prompting matters and how the words we choose steer the output that the model produces. You see here four relatively similar prompts which all have roughly the same context, but the desired output for each of them is different.
+
+[00:01:44.140] So I hope this helps you see how working backwards from the output you're looking for to help inform how you prompt is really important. If you're looking for a full detailed biography of a president, you'll need to write your prompt in such a way that you're very specific.
+
+[00:02:01.720] You can see this last prompt here, "Write a section of a biography of the sixth President of the United States, focusing only on his first year in office." If you wanted that output, but you started with, "Write a biography for each president of the United States," it's going to provide you with forty-six one-sentence summaries.
+
+[00:02:20.950] So you really need to think about what you're looking to achieve and whether any single prompt can get you there, or if you need to break your prompt into a series of prompts. Let's dig into the prompt engineering techniques. I'm going to start with refreshing on why persona is important. Without adopting a persona, if we ask
+
+[00:02:41.389] ChatGPT to summarize perfume trends in India for the past three years, it will give us a pretty generic high-level summary of shifting consumer fragrance preferences. However, if we tell it that you are a marketing manager at a beauty company exploring new territories, um, and asking it to summarize perfume trends in India
+
+[00:03:02.735] for the past three years, it will provide a very targeted fragrance preference trend summary with details about sustainability and ingredients insights, online versus digital trends, key industry players. In summary, it will target the output towards a marketing manager, which is the persona we assigned it to.
+
+[00:03:26.980] To talk about our first advance concept, delimiters. This is the idea of creating-- using, um, using something to create a logical break in the prompt. So here we've used quotations to really highlight the input text that we are asking to be translated. You can see the prompt says, "Translate the text
+
+[00:03:51.897] delimited by triple quotes to French." Here is that text with the quotation delimiters, and the output provides us with a translation. The second key advanced topic I wanna talk about is step-by-step instructions, so really breaking down the processing of a prompt into concrete steps.
+
+[00:04:14.520] Here we are telling the model that it will be given texts delimited by triple quotes, and we want it to start by reading the text, then provide feedback on grammar and structure, move on to rewriting the text with recommended edits, and finally translate the text into French and Spanish.
+
+[00:04:34.020] We have broken down what could have been a paragraph explanation of our prompt into very distinct steps that will help the model achieve that.
+
+[00:04:47.120] Moving on to few shot prompting. Few shot prompting actually provides an example within your prompt for ChatGPT to emulate. So in this prompt, we've used a couple of the advanced techniques. We are telling it, it will be provided with a text, that its task involves two steps that we've broken down into step-by-step instructions. The first will be to
+
+[00:05:10.720] summarize the text into one concise sentence. The second will be to translate that summary into French. We've given it more guidance in terms of creativity. We want it to not be very creative. And then we've used delimiters to provide the text to process.
+
+[00:05:27.800] And last here, we've done what we call few shop prompting, which is actually giving it an example of something that has already been summarized and translated.
+
+[00:05:39.700] Lastly, ChatGPT is a great prompt engineer, so you can use it to help you write your prompts. Here we've, uh, asked it to write a prompt that processes company ten K documentation, and you can see that the output has given us a very detailed prompt.
+
+[00:05:58.180] I'd like to move on to how to prompt within GPTs. Obviously, it's very important within GPTs for the model to follow the instructions And so here, you can see that, uh, the prompt within GPTs is really broken up into different sections.
+
+[00:06:17.536] Our key takeaways are to use section headers like context, instructions, example. Use spacing as well as delimiters to visually separate key parts of the input, and use formatting like markdown to help emphasize certain, uh, key headers, key pieces of information that the model should follow.
+
+[00:06:42.696] Here's a good e-example of prompt engineering within a GPT. You might be creating a GPT for the HR team to answer questions. Instead of putting this block of text, ideally, you're breaking into context with markdown saying, "You are a member of the HR team," and instructions that
+
+[00:07:04.108] inform the GPT that the user's question should be found in the knowledge document or should be found by browsing the web, and if it cannot be answered, the user should reach out to HR.
+
+[00:07:20.496] You can see here some of those call outs. Next, when it comes to GPTs that are connected to external tools via custom actions, it's important to pay close attention to action names and parameters and to understand their inputs and outputs. So here in a GPT where we are getting information on latitude and longitude and getting a weather forecast,
+
+[00:07:45.996] we wanna pay attention to the action name and the action parameter.
+
+[00:07:52.236] In so doing, we can add that information into the instructions. So we provide our context. A user will ask questions about the weather, and you will provide a weather forecast based on that latitude and longitude, and we used the action name and action path to inform the, the prompt.
+
+[00:08:15.096] Here we've used numbers to list ordered steps, made clear the action name and variable, and provided an additional note.
+
+[00:08:26.736] Lastly, prompt engineering is always a process of iteration, iterating your expectation toward the model output. Our advanced prompt engineering best practices in summary are to include ample context, use delimiters, specify the steps required, provide examples, and specify your output. I hope you found this helpful

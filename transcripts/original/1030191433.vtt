@@ -1,0 +1,532 @@
+WEBVTT
+
+1
+00:00:01.040 --> 00:00:04.899
+Hi, everyone. My name is Diane, and today
+I'm going to be taking you through
+
+2
+00:00:04.899 --> 00:00:06.340
+advanced prompt engineering.
+
+3
+00:00:07.240 --> 00:00:11.837
+Hopefully you watched our Introduction to
+Prompt Engineering video or attended one
+
+4
+00:00:11.837 --> 00:00:15.981
+of our ChatGPT Enterprise webinars.
+Ideally, you are already familiar with
+
+5
+00:00:15.981 --> 00:00:20.238
+the basic concepts of prompt engineering.
+In this video, I will outline more
+
+6
+00:00:20.238 --> 00:00:24.722
+advanced techniques and demonstrate how
+they can be used to achieve more precise
+
+7
+00:00:24.722 --> 00:00:27.049
+and nuanced responses. So let's get
+going.
+
+8
+00:00:31.200 --> 00:00:35.829
+To review, prompt engineering is the
+process of designing and refining the
+
+9
+00:00:35.829 --> 00:00:40.522
+language we use to get the best output
+from a large language model. Prompts
+
+10
+00:00:40.522 --> 00:00:45.088
+provide ChatGPT with the relevant
+context, information, instructions, and
+
+11
+00:00:45.088 --> 00:00:48.640
+examples to help it formulate the most
+relevant response.
+
+12
+00:00:50.520 --> 00:00:56.144
+In our introduction to prompt engineering
+video, we talked about the three things a
+
+13
+00:00:56.144 --> 00:00:59.780
+good prompt requires: context, role, and
+expectations.
+
+14
+00:01:00.660 --> 00:01:05.369
+Context grounds the model in the
+information required to complete the task
+
+15
+00:01:05.369 --> 00:01:10.336
+or answer the question at hand. Role
+allows it to adopt a persona based on its
+
+16
+00:01:10.336 --> 00:01:15.367
+understanding of what a marketer does, or
+an engineer. An expectation helps the
+
+17
+00:01:15.367 --> 00:01:20.270
+model understand how to structure its
+output. Are you looking for a sentence,
+
+18
+00:01:20.270 --> 00:01:22.979
+paragraphs, bullet points, JSON, et
+cetera?
+
+19
+00:01:25.760 --> 00:01:30.808
+I want to quickly talk about why
+prompting matters and how the words we
+
+20
+00:01:30.808 --> 00:01:36.290
+choose steer the output that the model
+produces. You see here four relatively
+
+21
+00:01:36.290 --> 00:01:41.916
+similar prompts which all have roughly
+the same context, but the desired output
+
+22
+00:01:41.916 --> 00:01:44.080
+for each of them is different.
+
+23
+00:01:44.140 --> 00:01:49.190
+So I hope this helps you see how working
+backwards from the output you're looking
+
+24
+00:01:49.190 --> 00:01:54.052
+for to help inform how you prompt is
+really important. If you're looking for a
+
+25
+00:01:54.052 --> 00:01:59.039
+full detailed biography of a president,
+you'll need to write your prompt in such
+
+26
+00:01:59.039 --> 00:02:01.060
+a way that you're very specific.
+
+27
+00:02:01.720 --> 00:02:06.269
+You can see this last prompt here, "Write
+a section of a biography of the sixth
+
+28
+00:02:06.269 --> 00:02:10.993
+President of the United States, focusing
+only on his first year in office." If you
+
+29
+00:02:10.993 --> 00:02:15.717
+wanted that output, but you started with,
+"Write a biography for each president of
+
+30
+00:02:15.717 --> 00:02:19.916
+the United States," it's going to provide
+you with forty-six one-sentence
+
+31
+00:02:19.916 --> 00:02:20.500
+summaries.
+
+32
+00:02:20.950 --> 00:02:24.983
+So you really need to think about what
+you're looking to achieve and whether any
+
+33
+00:02:24.983 --> 00:02:28.761
+single prompt can get you there, or if
+you need to break your prompt into a
+
+34
+00:02:28.761 --> 00:02:29.680
+series of prompts.
+
+35
+00:02:31.660 --> 00:02:36.393
+Let's dig into the prompt engineering
+techniques. I'm going to start with
+
+36
+00:02:36.393 --> 00:02:41.389
+refreshing on why persona is important.
+Without adopting a persona, if we ask
+
+37
+00:02:41.389 --> 00:02:46.451
+ChatGPT to summarize perfume trends in
+India for the past three years, it will
+
+38
+00:02:46.451 --> 00:02:51.251
+give us a pretty generic high-level
+summary of shifting consumer fragrance
+
+39
+00:02:51.251 --> 00:02:52.040
+preferences.
+
+40
+00:02:53.020 --> 00:02:57.688
+However, if we tell it that you are a
+marketing manager at a beauty company
+
+41
+00:02:57.688 --> 00:03:02.735
+exploring new territories, um, and asking
+it to summarize perfume trends in India
+
+42
+00:03:02.735 --> 00:03:07.593
+for the past three years, it will provide
+a very targeted fragrance preference
+
+43
+00:03:07.593 --> 00:03:12.135
+trend summary with details about
+sustainability and ingredients insights,
+
+44
+00:03:12.135 --> 00:03:15.290
+online versus digital trends, key
+industry players.
+
+45
+00:03:16.440 --> 00:03:21.750
+In summary, it will target the output
+towards a marketing manager, which is the
+
+46
+00:03:21.750 --> 00:03:23.520
+persona we assigned it to.
+
+47
+00:03:26.980 --> 00:03:33.696
+To talk about our first advance concept,
+delimiters. This is the idea of
+
+48
+00:03:33.696 --> 00:03:40.980
+creating-- using, um, using something to
+create a logical break in the prompt.
+
+49
+00:03:41.660 --> 00:03:46.883
+So here we've used quotations to really
+highlight the input text that we are
+
+50
+00:03:46.883 --> 00:03:51.897
+asking to be translated. You can see the
+prompt says, "Translate the text
+
+51
+00:03:51.897 --> 00:03:57.050
+delimited by triple quotes to French."
+Here is that text with the quotation
+
+52
+00:03:57.050 --> 00:04:01.019
+delimiters, and the output provides us
+with a translation.
+
+53
+00:04:03.100 --> 00:04:08.212
+The second key advanced topic I wanna
+talk about is step-by-step instructions,
+
+54
+00:04:08.212 --> 00:04:12.859
+so really breaking down the processing of
+a prompt into concrete steps.
+
+55
+00:04:14.520 --> 00:04:19.496
+Here we are telling the model that it
+will be given texts delimited by triple
+
+56
+00:04:19.496 --> 00:04:24.276
+quotes, and we want it to start by
+reading the text, then provide feedback
+
+57
+00:04:24.276 --> 00:04:28.925
+on grammar and structure, move on to
+rewriting the text with recommended
+
+58
+00:04:28.925 --> 00:04:32.920
+edits, and finally translate the text
+into French and Spanish.
+
+59
+00:04:34.020 --> 00:04:39.770
+We have broken down what could have been
+a paragraph explanation of our prompt
+
+60
+00:04:39.770 --> 00:04:44.399
+into very distinct steps that will help
+the model achieve that.
+
+61
+00:04:47.120 --> 00:04:53.203
+Moving on to few shot prompting. Few shot
+prompting actually provides an example
+
+62
+00:04:53.203 --> 00:04:56.360
+within your prompt for ChatGPT to
+emulate.
+
+63
+00:04:57.200 --> 00:05:02.072
+So in this prompt, we've used a couple of
+the advanced techniques. We are telling
+
+64
+00:05:02.072 --> 00:05:06.883
+it, it will be provided with a text, that
+its task involves two steps that we've
+
+65
+00:05:06.883 --> 00:05:10.720
+broken down into step-by-step
+instructions. The first will be to
+
+66
+00:05:10.720 --> 00:05:13.399
+summarize the text into one concise
+sentence.
+
+67
+00:05:13.980 --> 00:05:19.057
+The second will be to translate that
+summary into French. We've given it more
+
+68
+00:05:19.057 --> 00:05:24.135
+guidance in terms of creativity. We want
+it to not be very creative. And then
+
+69
+00:05:24.135 --> 00:05:27.610
+we've used delimiters to provide the text
+to process.
+
+70
+00:05:27.800 --> 00:05:32.048
+And last here, we've done what we call
+few shop prompting, which is actually
+
+71
+00:05:32.048 --> 00:05:35.956
+giving it an example of something that
+has already been summarized and
+
+72
+00:05:35.956 --> 00:05:36.580
+translated.
+
+73
+00:05:39.700 --> 00:05:44.168
+Lastly, ChatGPT is a great prompt
+engineer, so you can use it to help you
+
+74
+00:05:44.168 --> 00:05:48.884
+write your prompts. Here we've, uh, asked
+it to write a prompt that processes
+
+75
+00:05:48.884 --> 00:05:53.787
+company ten K documentation, and you can
+see that the output has given us a very
+
+76
+00:05:53.787 --> 00:05:54.779
+detailed prompt.
+
+77
+00:05:58.180 --> 00:06:03.740
+I'd like to move on to how to prompt
+within GPTs. Obviously, it's very
+
+78
+00:06:03.740 --> 00:06:10.026
+important within GPTs for the model to
+follow the instructions And so here, you
+
+79
+00:06:10.026 --> 00:06:15.990
+can see that, uh, the prompt within GPTs
+is really broken up into different
+
+80
+00:06:15.990 --> 00:06:16.715
+sections.
+
+81
+00:06:17.536 --> 00:06:22.856
+Our key takeaways are to use section
+headers like context, instructions,
+
+82
+00:06:22.856 --> 00:06:23.456
+example.
+
+83
+00:06:25.036 --> 00:06:30.889
+Use spacing as well as delimiters to
+visually separate key parts of the input,
+
+84
+00:06:30.889 --> 00:06:36.895
+and use formatting like markdown to help
+emphasize certain, uh, key headers, key
+
+85
+00:06:36.895 --> 00:06:40.696
+pieces of information that the model
+should follow.
+
+86
+00:06:42.696 --> 00:06:46.316
+Here's a good e-example of prompt
+engineering within a GPT.
+
+87
+00:06:47.916 --> 00:06:51.456
+You might be creating a GPT for the HR
+team to answer questions.
+
+88
+00:06:53.276 --> 00:06:58.620
+Instead of putting this block of text,
+ideally, you're breaking into context
+
+89
+00:06:58.620 --> 00:07:04.108
+with markdown saying, "You are a member
+of the HR team," and instructions that
+
+90
+00:07:04.108 --> 00:07:09.809
+inform the GPT that the user's question
+should be found in the knowledge document
+
+91
+00:07:09.809 --> 00:07:15.296
+or should be found by browsing the web,
+and if it cannot be answered, the user
+
+92
+00:07:15.296 --> 00:07:16.936
+should reach out to HR.
+
+93
+00:07:20.496 --> 00:07:22.695
+You can see here some of those call outs.
+
+94
+00:07:24.956 --> 00:07:29.793
+Next, when it comes to GPTs that are
+connected to external tools via custom
+
+95
+00:07:29.793 --> 00:07:34.761
+actions, it's important to pay close
+attention to action names and parameters
+
+96
+00:07:34.761 --> 00:07:39.467
+and to understand their inputs and
+outputs. So here in a GPT where we are
+
+97
+00:07:39.467 --> 00:07:44.436
+getting information on latitude and
+longitude and getting a weather forecast,
+
+98
+00:07:45.996 --> 00:07:48.566
+we wanna pay attention to the action name
+and the action parameter.
+
+99
+00:07:52.236 --> 00:07:56.512
+In so doing, we can add that information
+into the instructions. So we provide our
+
+100
+00:07:56.512 --> 00:08:00.522
+context. A user will ask questions about
+the weather, and you will provide a
+
+101
+00:08:00.522 --> 00:08:03.356
+weather forecast based on that latitude
+and longitude,
+
+102
+00:08:05.136 --> 00:08:11.536
+and we used the action name and action
+path to inform the, the prompt.
+
+103
+00:08:15.096 --> 00:08:20.448
+Here we've used numbers to list ordered
+steps, made clear the action name and
+
+104
+00:08:20.448 --> 00:08:23.336
+variable, and provided an additional
+note.
+
+105
+00:08:26.736 --> 00:08:31.942
+Lastly, prompt engineering is always a
+process of iteration, iterating your
+
+106
+00:08:31.942 --> 00:08:34.476
+expectation toward the model output.
+
+107
+00:08:36.316 --> 00:08:41.380
+Our advanced prompt engineering best
+practices in summary are to include ample
+
+108
+00:08:41.380 --> 00:08:46.182
+context, use delimiters, specify the
+steps required, provide examples, and
+
+109
+00:08:46.182 --> 00:08:49.406
+specify your output. I hope you found
+this helpful
